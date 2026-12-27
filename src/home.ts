@@ -15,11 +15,26 @@ function artwork( item: HTMLElement ) {
 const hero = document.querySelector< HTMLElement >( '#hero-row' )!;
 const items = [ ...hero.querySelectorAll< HTMLElement >( ITEM ) ];
 
+function show( isBalanced: boolean ) {
+	hero.classList.toggle( 'is-same-height', ! isBalanced );
+	items.forEach( ( item ) => item.classList.toggle( 'is-unmeasured', ! isBalanced ) );
+}
+
+/** The row keeps the height of its taller state, so that the switch below it stays in place. */
+function reserveHeight() {
+	const isBalanced = ! hero.classList.contains( 'is-same-height' );
+	hero.style.minHeight = '';
+	const heights = [ ! isBalanced, isBalanced ].map( ( state ) => {
+		show( state );
+		return hero.getBoundingClientRect().height;
+	} );
+	hero.style.minHeight = Math.max( ...heights ) + 'px';
+}
+
 function setBalanced( isBalanced: boolean ) {
 	const before = items.map( artwork );
 	items.forEach( ( item ) => item.getAnimations().forEach( ( animation ) => animation.cancel() ) );
-	hero.classList.toggle( 'is-same-height', ! isBalanced );
-	items.forEach( ( item ) => item.classList.toggle( 'is-unmeasured', ! isBalanced ) );
+	show( isBalanced );
 	if ( isCalm ) {
 		return;
 	}
@@ -35,6 +50,13 @@ function setBalanced( isBalanced: boolean ) {
 
 const mode = document.querySelector< HTMLElement >( '#hero-mode' )!;
 mode.hidden = false;
+let stageWidth = 0;
+new ResizeObserver( ( [ { contentRect } ] ) => {
+	if ( contentRect.width !== stageWidth ) {
+		stageWidth = contentRect.width;
+		reserveHeight();
+	}
+} ).observe( hero.parentElement! );
 mode.addEventListener( 'change', ( event ) => setBalanced( ( event.target as HTMLInputElement ).value === 'balanced' ) );
 
 const form = document.querySelector< HTMLFormElement >( '#controls' )!;
