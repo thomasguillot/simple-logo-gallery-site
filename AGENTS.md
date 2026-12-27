@@ -84,7 +84,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
 4. The first time, make the Space public and let search engines in:
 
    ```sh
-   sf access set --space simple-logo-gallery --level public --role viewer --indexing --comments-live off --comments-previews off --visitors off --cursors off
+   sf access set --space simple-logo-gallery --level public --role viewer --indexing
    ```
 
 5. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
