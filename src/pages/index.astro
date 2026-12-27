@@ -14,7 +14,7 @@ import LogoRow from '../components/LogoRow.astro';
 const { layouts } = product;
 const names: Record< string, string > = { wrap: 'Wrap', row: 'One row', marquee: 'Marquee' };
 /** What the plugin did with a logo, in words. */
-const shapeOf = ( { w, h }: ( typeof logos )[ number ] ) => ( w / h > 4 ? 'Long, so it is lower' : w / h < 1.5 ? 'Compact, so it is taller' : 'In between' );
+const shapeOf = ( { w, h }: ( typeof logos )[ number ] ) => ( w / h > 4 ? 'Wide, so it is made smaller' : w / h < 1.5 ? 'Compact, so it is made bigger' : 'Somewhere in between' );
 const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marquee' ], [ 0, 'scripts for your visitors to load' ], [ 1, 'size to set, for the whole row' ] ];
 ---
 
@@ -27,13 +27,13 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 				<label><input type="radio" name="mode" value="balanced" checked autocomplete="off" /><span>With the plugin</span></label>
 			</fieldset>
 		</div>
-		<p class="lead__standfirst">Simple Logo Gallery is a WordPress block. It sizes each logo by how big it looks, not by how high its file is.</p>
+		<p class="lead__standfirst">Simple Logo Gallery is a WordPress block. It gives each logo the size that looks right next to the others.</p>
 		<Buttons blueprint="blueprint.json" />
 		<Fragment slot="rail"><Figures title="In the plugin" items={ figures } /></Fragment>
 	</Lead>
 
 	<Section title="Every logo gets its own size" id="how" more={ { href: '/how-sizing-works/', text: 'How it works' } }>
-		<p class="intro">At the same height, a long name looks huge next to a round badge. So the plugin looks at each logo when you add it, and works out how big it seems to the eye. Long, thin logos become lower. Short, compact ones become taller. That way they look about the same size. Transparent space around a logo is cut off.</p>
+		<p class="intro">Give all logos the same height, and a long name looks huge next to a round badge. So the plugin looks at each logo when you add it, and works out how big it seems to the eye. It makes wide logos smaller and compact ones bigger, until they look about the same size. It also cuts off the empty space around a logo.</p>
 		<ul class="logo-sheet" role="list">
 			{ logos.map( ( logo ) => (
 				<li>
