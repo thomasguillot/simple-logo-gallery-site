@@ -1,0 +1,1786 @@
+[
+	{
+		"title": "Install Simple Logo Gallery",
+		"description": "Put the plugin on your site.",
+		"url": "/install/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: download upload activate requirements update zip demo"
+				},
+				{
+					"content": "This page is for site owners. It takes a few minutes, and you do not need to know any code."
+				},
+				{
+					"heading": "try-it-first",
+					"content": "Open the block in WordPress Playground. It runs in your browser, on a made-up site with made-up logos. Nothing you do there is kept."
+				},
+				{
+					"heading": "what-you-need",
+					"content": "WordPress 7.0 or later."
+				},
+				{
+					"heading": "what-you-need",
+					"content": "PHP 8.3 or later. Your host can tell you which version you have. In WordPress it is under **Tools**, **Site Health**, **Info**, **Server**."
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "Download `simple-logo-gallery.zip` from the latest release. Keep it zipped."
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "In WordPress, go to **Plugins**, **Add Plugin**. You see the plugin directory, with **Upload Plugin** near the title."
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "Choose **Upload Plugin**. A field for a file appears."
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "Pick the zip file and choose **Install Now**. WordPress says **Plugin installed successfully.**"
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "Choose **Activate Plugin**. You return to the list of plugins, with Simple Logo Gallery active."
+				},
+				{
+					"heading": "install-the-plugin",
+					"content": "There is no settings page. Everything is set on the block itself."
+				},
+				{
+					"heading": "update-the-plugin",
+					"content": "Simple Logo Gallery is downloaded from GitHub for now, so WordPress does not tell you about new versions."
+				},
+				{
+					"heading": "update-the-plugin",
+					"content": "Download the new zip."
+				},
+				{
+					"heading": "update-the-plugin",
+					"content": "Upload it as above. WordPress says **This plugin is already installed.** and shows both versions."
+				},
+				{
+					"heading": "update-the-plugin",
+					"content": "Choose **Replace current with uploaded**. Your galleries stay."
+				},
+				{
+					"heading": "turn-it-off",
+					"content": "Deactivate or delete the plugin and your galleries no longer show on your site. The logos stay in the Media Library, and the galleries stay in your pages. They show again when the plugin is back."
+				},
+				{
+					"heading": "turn-it-off",
+					"content": "To keep the logos visible without the plugin, turn each gallery into a Gallery block first."
+				},
+				{
+					"heading": "next",
+					"content": "Add your first gallery"
+				}
+			],
+			"headings": [
+				{
+					"id": "try-it-first",
+					"content": "Try it first"
+				},
+				{
+					"id": "what-you-need",
+					"content": "What you need"
+				},
+				{
+					"id": "install-the-plugin",
+					"content": "Install the plugin"
+				},
+				{
+					"id": "update-the-plugin",
+					"content": "Update the plugin"
+				},
+				{
+					"id": "turn-it-off",
+					"content": "Turn it off"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Your first gallery",
+		"description": "Put a row of logos on a page.",
+		"url": "/first-gallery/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: start begin add logos block upload"
+				},
+				{
+					"content": "This page is for editors. Before you start, have your logo files at hand. Prepare logo files says which ones work best."
+				},
+				{
+					"heading": "add-the-block",
+					"content": "Open a page or a post."
+				},
+				{
+					"heading": "add-the-block",
+					"content": "Choose the plus button at the top of the editor. The block inserter opens."
+				},
+				{
+					"heading": "add-the-block",
+					"content": "Search for **logo** and choose **Simple Logo Gallery**. An empty box appears on the page. You can also type `/logo` on an empty line."
+				},
+				{
+					"heading": "add-your-logos",
+					"content": "Drop your files on the box, choose **Upload**, or pick files already on your site with **Media Library**."
+				},
+				{
+					"heading": "add-your-logos",
+					"content": "Wait a moment. The logos show in the order you chose them, each already sized. There is nothing to set for that."
+				},
+				{
+					"heading": "publish",
+					"content": "Choose **Publish**, or **Save** on a page that is already public."
+				},
+				{
+					"heading": "publish",
+					"content": "Open the page on your site. The logos show as they did in the editor."
+				},
+				{
+					"heading": "next",
+					"content": "Add more logos and order them"
+				},
+				{
+					"heading": "next",
+					"content": "Choose a layout"
+				},
+				{
+					"heading": "next",
+					"content": "Change size and spacing"
+				},
+				{
+					"heading": "next",
+					"content": "Add alternative text, so that everyone knows what the logos are"
+				}
+			],
+			"headings": [
+				{
+					"id": "add-the-block",
+					"content": "Add the block"
+				},
+				{
+					"id": "add-your-logos",
+					"content": "Add your logos"
+				},
+				{
+					"id": "publish",
+					"content": "Publish"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add more logos and order them",
+		"description": "Put new logos in a gallery and set the order.",
+		"url": "/add-logos/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: move drag reorder edit gallery"
+				},
+				{
+					"content": "This page is for editors."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Click the gallery. Its toolbar appears."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Choose **Add logos**. A WordPress window opens, called **Edit gallery**."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Choose **Add to gallery** on its left."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Pick logos, or upload them under **Upload files**."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Choose the **Add to gallery** button. You return to **Edit gallery**, with the new logos in the list."
+				},
+				{
+					"heading": "add-logos",
+					"content": "Choose **Update gallery**. The logos show on the page."
+				},
+				{
+					"heading": "add-logos",
+					"content": "The window can also drag logos into another order and remove them. Captions that you type there do not show."
+				},
+				{
+					"heading": "add-logos",
+					"content": "A logo whose file is not in this site's Media Library, such as one in content copied from another site, is not listed in the window. It stays in the gallery, ahead of the listed logos. Move or remove it on the page."
+				},
+				{
+					"heading": "move-one-logo",
+					"content": "Click the logo you want to move."
+				},
+				{
+					"heading": "move-one-logo",
+					"content": "Choose **Move left** or **Move right** in its toolbar, or drag the logo. It takes its new place at once."
+				},
+				{
+					"heading": "move-one-logo",
+					"content": "Save the page when the order is right."
+				}
+			],
+			"headings": [
+				{
+					"id": "add-logos",
+					"content": "Add logos"
+				},
+				{
+					"id": "move-one-logo",
+					"content": "Move one logo"
+				}
+			]
+		}
+	},
+	{
+		"title": "Replace a logo",
+		"description": "Put a new file in a logo's place, or update its size after the file changed.",
+		"url": "/replace-a-logo/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: swap update file measure again"
+				},
+				{
+					"content": "This page is for editors."
+				},
+				{
+					"heading": "use-another-file",
+					"content": "Click the logo."
+				},
+				{
+					"heading": "use-another-file",
+					"content": "Choose **Replace** in its toolbar."
+				},
+				{
+					"heading": "use-another-file",
+					"content": "Choose **Upload** and pick a file. Or choose **Open Media Library**, pick the logo and choose **Select**."
+				},
+				{
+					"heading": "use-another-file",
+					"content": "The new logo takes the place of the old one and is measured. A link on the logo stays."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Do this when you edited the image in the Media Library, or swapped the file under the same name."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Click the gallery, not one logo."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Open **Logos** and choose **Measure logos again**. A message says **Logos measured.**"
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Save the page."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "If the editor cannot read a file, the message says that the logo could not be measured, and the logo keeps its size."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "A file that was given a different name outside the editor has to be chosen again with **Replace**."
+				}
+			],
+			"headings": [
+				{
+					"id": "use-another-file",
+					"content": "Use another file"
+				},
+				{
+					"id": "after-the-file-changed",
+					"content": "After the file changed"
+				}
+			]
+		}
+	},
+	{
+		"title": "Link your logos",
+		"description": "Send visitors to a website when they click a logo.",
+		"url": "/link-logos/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: url address new tab"
+				},
+				{
+					"content": "This page is for editors."
+				},
+				{
+					"heading": "add-a-link",
+					"content": "Click the logo."
+				},
+				{
+					"heading": "add-a-link",
+					"content": "Choose **Link** in its toolbar. A box appears, with **Search or type URL**."
+				},
+				{
+					"heading": "add-a-link",
+					"content": "Type the address, or search for one of your pages, and press Enter. The button becomes **Edit link**."
+				},
+				{
+					"heading": "add-a-link",
+					"content": "Save the page."
+				},
+				{
+					"heading": "add-a-link",
+					"content": "Give each linked logo alternative text. It is the name of the link for people who use a screen reader."
+				},
+				{
+					"heading": "change-or-remove-a-link",
+					"content": "Click the logo and choose **Edit link**."
+				},
+				{
+					"heading": "change-or-remove-a-link",
+					"content": "Choose **Edit link** in the box to type another address, or **Remove link**."
+				},
+				{
+					"heading": "open-links-in-a-new-tab",
+					"content": "Click the gallery, not one logo. It needs at least one linked logo."
+				},
+				{
+					"heading": "open-links-in-a-new-tab",
+					"content": "In the settings sidebar, turn on **Open links in a new tab**. Every link in this gallery now does so."
+				}
+			],
+			"headings": [
+				{
+					"id": "add-a-link",
+					"content": "Add a link"
+				},
+				{
+					"id": "change-or-remove-a-link",
+					"content": "Change or remove a link"
+				},
+				{
+					"id": "open-links-in-a-new-tab",
+					"content": "Open links in a new tab"
+				}
+			]
+		}
+	},
+	{
+		"title": "Hide or remove a logo",
+		"description": "Take a logo out of sight for a while, on some screens, or for good.",
+		"url": "/hide-and-remove-logos/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: delete visibility mobile desktop"
+				},
+				{
+					"content": "This page is for editors."
+				},
+				{
+					"heading": "remove-a-logo",
+					"content": "Click the logo."
+				},
+				{
+					"heading": "remove-a-logo",
+					"content": "Open **Options**, the three dots in its toolbar."
+				},
+				{
+					"heading": "remove-a-logo",
+					"content": "Choose **Delete**. The logo leaves the gallery. Its file stays in the Media Library."
+				},
+				{
+					"heading": "hide-a-logo",
+					"content": "Click the logo, open **Options** and choose **Hide**. A window called **Hide block** opens."
+				},
+				{
+					"heading": "hide-a-logo",
+					"content": "Tick **Omit from published content** to hide it from everyone. Or tick **Hide on Desktop**, **Hide on Tablet** or **Hide on Mobile**."
+				},
+				{
+					"heading": "hide-a-logo",
+					"content": "Choose **Apply**, then save the page."
+				},
+				{
+					"heading": "show-it-again",
+					"content": "A logo that is omitted no longer shows in the editor either."
+				},
+				{
+					"heading": "show-it-again",
+					"content": "Choose **Document Overview** at the top of the editor. The List View opens."
+				},
+				{
+					"heading": "show-it-again",
+					"content": "Open the gallery in the list and click the hidden logo."
+				},
+				{
+					"heading": "show-it-again",
+					"content": "Open **Options** and choose **Show**. The **Hide block** window opens again."
+				},
+				{
+					"heading": "show-it-again",
+					"content": "Untick the choice and choose **Apply**."
+				}
+			],
+			"headings": [
+				{
+					"id": "remove-a-logo",
+					"content": "Remove a logo"
+				},
+				{
+					"id": "hide-a-logo",
+					"content": "Hide a logo"
+				},
+				{
+					"id": "show-it-again",
+					"content": "Show it again"
+				}
+			]
+		}
+	},
+	{
+		"title": "Prepare logo files",
+		"description": "Which files work best.",
+		"url": "/logo-files/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: png svg jpg transparent background box"
+				},
+				{
+					"content": "This page is for site owners and editors."
+				},
+				{
+					"content": "**Get a PNG with a transparent background.** It sits well on any color. Designers and brand pages often offer one."
+				},
+				{
+					"content": "**Make it big enough.** Screens can be twice or three times as sharp as the size shown. At the default size, 600 pixels on the longer side is plenty."
+				},
+				{
+					"content": "**Keep one logo in each file.** A picture with several logos in it counts as one."
+				},
+				{
+					"content": "**Leave transparent margins as they are.** The block ignores them."
+				},
+				{
+					"heading": "svg-files",
+					"content": "SVG stays sharp at any size, but WordPress refuses the upload: “Sorry, you are not allowed to upload this file type.” You need a plugin that allows SVG files."
+				},
+				{
+					"heading": "solid-backgrounds",
+					"content": "A JPG, or any picture with a solid background, is shown whole, background included. The block sizes it by the artwork inside. On a page of the same color you only see the logo. On another color you see a box."
+				},
+				{
+					"heading": "solid-backgrounds",
+					"content": "Cut wide margins off such a file first. A small logo in a large picture ends up smaller than the others."
+				}
+			],
+			"headings": [
+				{
+					"id": "svg-files",
+					"content": "SVG files"
+				},
+				{
+					"id": "solid-backgrounds",
+					"content": "Solid backgrounds"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add alternative text",
+		"description": "Say what each logo is, for people who cannot see it.",
+		"url": "/alt-text/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: accessibility screen reader media library"
+				},
+				{
+					"content": "This page is for site owners and editors. The text of a logo comes from the Media Library, not from the block."
+				},
+				{
+					"content": "In WordPress, go to **Media**, **Library**."
+				},
+				{
+					"content": "Click the logo."
+				},
+				{
+					"content": "Fill in **Alternative Text**, usually the name of the organization. It is saved when you leave the field."
+				},
+				{
+					"content": "The site uses the new text at once. You do not need to edit the page again. To check, click the logo in the editor: the sidebar shows its text. For a linked logo with none, see Linked logos."
+				},
+				{
+					"heading": "logos-from-a-gallery",
+					"content": "A logo that came from a Gallery or Image block can carry the text that was typed there. Visitors get it until the Media Library has a text for that image. If you clear the text in the Media Library, the logo has none."
+				},
+				{
+					"heading": "linked-logos",
+					"content": "A link needs a name. If a linked logo has no alternative text, the block uses the title of the image in the Media Library, or the name of the file. Fill in the alternative text so that people hear the name of the organization."
+				}
+			],
+			"headings": [
+				{
+					"id": "logos-from-a-gallery",
+					"content": "Logos from a Gallery"
+				},
+				{
+					"id": "linked-logos",
+					"content": "Linked logos"
+				}
+			]
+		}
+	},
+	{
+		"title": "Accessibility",
+		"description": "What the block does for people who use a screen reader or a keyboard, or want less motion, and what is up to you.",
+		"url": "/accessibility/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: keyboard screen reader reduced motion contrast"
+				},
+				{
+					"content": "This page is for everyone."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "The logos are a list, so a screen reader can say how many there are."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "A logo without a link and without alternative text is skipped by screen readers."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "A marquee repeats the logos to make its loop. The copies are hidden from screen readers and from the Tab key."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "A marquee has a pause button that works with the keyboard. Its name is **Pause logos**."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "Visitors who ask for less motion get rows that stand still."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "A text for every logo that means something."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "Enough contrast between the logos and the background."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "The pause button: keep it on, unless the page has another way to stop the movement."
+				}
+			],
+			"headings": [
+				{
+					"id": "what-the-block-does",
+					"content": "What the block does"
+				},
+				{
+					"id": "what-is-up-to-you",
+					"content": "What is up to you"
+				}
+			]
+		}
+	},
+	{
+		"title": "Turn a Gallery into logos",
+		"description": "Keep the images you already placed, and change the block around them.",
+		"url": "/gallery-to-logos/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: transform convert image block"
+				},
+				{
+					"content": "This page is for editors."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "Click the Gallery block. To use separate Image blocks, select them all."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "Click the first icon in the toolbar, which shows the block's type."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "Under **Transform to**, choose **Simple Logo Gallery**. The images become logos, sized to match."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "The order, links and alternative text stay. Captions do not come along. Wide and full width stay. If every link opened in a new tab, they still do."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "Where the Media Library has another text for an image, visitors get that one."
+				},
+				{
+					"heading": "from-a-gallery-or-from-image-blocks",
+					"content": "A Gallery that WordPress fills by itself, with dynamic content, cannot be turned into logos."
+				},
+				{
+					"heading": "turn-logos-back-into-a-gallery",
+					"content": "Click the gallery and click its icon in the toolbar."
+				},
+				{
+					"heading": "turn-logos-back-into-a-gallery",
+					"content": "Choose **Gallery**. Order, links, alternative text and wide or full width stay. Sizes, spacing and layout do not."
+				}
+			],
+			"headings": [
+				{
+					"id": "from-a-gallery-or-from-image-blocks",
+					"content": "From a Gallery or from Image blocks"
+				},
+				{
+					"id": "turn-logos-back-into-a-gallery",
+					"content": "Turn logos back into a Gallery"
+				}
+			]
+		}
+	},
+	{
+		"title": "Use a gallery on several pages",
+		"description": "Save a gallery as a WordPress pattern and add it wherever you need it.",
+		"url": "/patterns/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: pattern synced reuse"
+				},
+				{
+					"content": "This page is for editors. The plugin does not come with patterns of its own."
+				},
+				{
+					"heading": "save-it-as-a-pattern",
+					"content": "Click the gallery and open **Options**, the three dots in the toolbar."
+				},
+				{
+					"heading": "save-it-as-a-pattern",
+					"content": "Choose **Create pattern**. A window called **Add Pattern** opens."
+				},
+				{
+					"heading": "save-it-as-a-pattern",
+					"content": "Give it a name, such as Our sponsors."
+				},
+				{
+					"heading": "save-it-as-a-pattern",
+					"content": "Leave **Synced** on for the same logos everywhere. Turn it off for a starting point that each page changes."
+				},
+				{
+					"heading": "save-it-as-a-pattern",
+					"content": "Choose **Add**."
+				},
+				{
+					"heading": "add-it-to-another-page",
+					"content": "Open the page and choose the plus button."
+				},
+				{
+					"heading": "add-it-to-another-page",
+					"content": "Choose **Patterns**, then **Site patterns**. In WordPress 7.0, it is called **My patterns**."
+				},
+				{
+					"heading": "add-it-to-another-page",
+					"content": "Click your pattern."
+				},
+				{
+					"heading": "change-a-synced-pattern",
+					"content": "Click the pattern on any page."
+				},
+				{
+					"heading": "change-a-synced-pattern",
+					"content": "Choose **Edit original** in the toolbar."
+				},
+				{
+					"heading": "change-a-synced-pattern",
+					"content": "Change the logos and choose **Save**. Every page with the pattern shows the change."
+				},
+				{
+					"heading": "change-a-synced-pattern",
+					"content": "Choose **Back** to return to your page."
+				},
+				{
+					"heading": "change-a-pattern-that-is-not-synced",
+					"content": "Each page has its own copy, and the editor keeps the design in place. You can replace, link and move logos, and use **Add logos**. For **Layout**, **Size** and the other settings, choose **Edit pattern** in the sidebar."
+				}
+			],
+			"headings": [
+				{
+					"id": "save-it-as-a-pattern",
+					"content": "Save it as a pattern"
+				},
+				{
+					"id": "add-it-to-another-page",
+					"content": "Add it to another page"
+				},
+				{
+					"id": "change-a-synced-pattern",
+					"content": "Change a synced pattern"
+				},
+				{
+					"id": "change-a-pattern-that-is-not-synced",
+					"content": "Change a pattern that is not synced"
+				}
+			]
+		}
+	},
+	{
+		"title": "Common problems",
+		"description": "Answers for when a gallery does not look or behave as you expect.",
+		"url": "/common-problems/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: help fix wrong tiny white box"
+				},
+				{
+					"content": "This page is for everyone."
+				},
+				{
+					"heading": "the-logos-wrap-onto-two-rows",
+					"content": "The row is as wide as the content around it. Make the gallery wider, lower the size or spacing, or choose another layout."
+				},
+				{
+					"heading": "the-logos-are-tiny",
+					"content": "The layout is **One row** and there are too many logos for the width. Choose **Wrap** or **Marquee**."
+				},
+				{
+					"heading": "one-logo-looks-too-big-or-too-small",
+					"content": "See Why does a logo look too big or too small?"
+				},
+				{
+					"heading": "a-logo-has-a-white-box-around-it",
+					"content": "The file has a background. See Solid backgrounds."
+				},
+				{
+					"heading": "my-logos-cannot-be-seen-on-a-dark-section",
+					"content": "Make them white, or upload light versions."
+				},
+				{
+					"heading": "the-marquee-does-not-move",
+					"content": "It never moves in the editor. Look at the page itself."
+				},
+				{
+					"heading": "the-marquee-does-not-move",
+					"content": "Your device may be set to reduce motion. You then see wrapping rows."
+				},
+				{
+					"heading": "the-marquee-does-not-move",
+					"content": "The pointer is over the logos, or the pause button is on."
+				},
+				{
+					"heading": "the-upload-is-refused",
+					"content": "WordPress does not accept SVG files by itself. Use a PNG, or see SVG files."
+				},
+				{
+					"heading": "a-logo-keeps-its-empty-margins",
+					"content": "The margins may not be transparent. See Solid backgrounds."
+				},
+				{
+					"heading": "a-logo-keeps-its-empty-margins",
+					"content": "It can also happen when your images come from another address, such as a content delivery network, that does not let the editor read them. The block then sizes the logo by the shape of the whole file. Ask your host to allow cross-origin requests (CORS) for images, then choose **Measure logos again**."
+				},
+				{
+					"heading": "the-text-for-a-logo-is-wrong",
+					"content": "Change it in the Media Library."
+				},
+				{
+					"heading": "the-galleries-are-gone-from-the-site",
+					"content": "Check under **Plugins** that Simple Logo Gallery is active."
+				},
+				{
+					"heading": "still-stuck",
+					"content": "Open an issue."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-logos-wrap-onto-two-rows",
+					"content": "The logos wrap onto two rows"
+				},
+				{
+					"id": "the-logos-are-tiny",
+					"content": "The logos are tiny"
+				},
+				{
+					"id": "one-logo-looks-too-big-or-too-small",
+					"content": "One logo looks too big or too small"
+				},
+				{
+					"id": "a-logo-has-a-white-box-around-it",
+					"content": "A logo has a white box around it"
+				},
+				{
+					"id": "my-logos-cannot-be-seen-on-a-dark-section",
+					"content": "My logos cannot be seen on a dark section"
+				},
+				{
+					"id": "the-marquee-does-not-move",
+					"content": "The marquee does not move"
+				},
+				{
+					"id": "the-upload-is-refused",
+					"content": "The upload is refused"
+				},
+				{
+					"id": "a-logo-keeps-its-empty-margins",
+					"content": "A logo keeps its empty margins"
+				},
+				{
+					"id": "the-text-for-a-logo-is-wrong",
+					"content": "The text for a logo is wrong"
+				},
+				{
+					"id": "the-galleries-are-gone-from-the-site",
+					"content": "The galleries are gone from the site"
+				},
+				{
+					"id": "still-stuck",
+					"content": "Still stuck?"
+				}
+			]
+		}
+	},
+	{
+		"title": "Choose a layout",
+		"description": "Wrapping rows, one row or a marquee, and where the logos sit.",
+		"url": "/layouts/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: wrap one row marquee align center left right"
+				},
+				{
+					"content": "This page is for site owners and editors."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "Click the gallery."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "Under **Layout**, choose **Wrap**, **One row** or **Marquee**."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "Save, and look at the page."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "| Layout   | When the logos do not fit | Good for                   |\n| -------- | ------------------------- | -------------------------- |\n| **Wrap** | They go onto more rows    | Most pages, and long lists |",
+					"table": "table-0"
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "| Layout      | When the logos do not fit | Good for                            |\n| ----------- | ------------------------- | ----------------------------------- |\n| **One row** | They all shrink           | A few logos that must stay together |",
+					"table": "table-0"
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "| Layout      | When the logos do not fit | Good for                    |\n| ----------- | ------------------------- | --------------------------- |\n| **Marquee** | They scroll in a loop     | Many logos in little height |",
+					"table": "table-0"
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "**Wrap** is the default. The row is as wide as the content around it, and the browser evens out the rows."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "With **One row**, logos and spacing shrink together. With many logos on a phone they get very small. Choose **Wrap** or **Marquee** then."
+				},
+				{
+					"heading": "pick-a-layout",
+					"content": "For **Marquee**, see Set up a marquee."
+				},
+				{
+					"heading": "make-the-gallery-wider",
+					"content": "Click the gallery and choose **Align block** in the toolbar. In WordPress 7.0, it is called **Align**."
+				},
+				{
+					"heading": "make-the-gallery-wider",
+					"content": "Choose **Wide width** or **Full width**. There is now room for more logos on each row."
+				},
+				{
+					"heading": "move-the-logos-left-center-or-right",
+					"content": "Click the gallery and choose **Change items justification** in the toolbar."
+				},
+				{
+					"heading": "move-the-logos-left-center-or-right",
+					"content": "Choose **Justify items left**, **Justify items center** or **Justify items right**. Center is the default."
+				},
+				{
+					"heading": "move-the-logos-left-center-or-right",
+					"content": "In a marquee this places the pause button, and the logos of visitors who ask for less motion."
+				},
+				{
+					"heading": "on-a-phone",
+					"content": "On screens up to 600px wide, logos and spacing are a little smaller. The layout stays the one you chose."
+				}
+			],
+			"headings": [
+				{
+					"id": "pick-a-layout",
+					"content": "Pick a layout"
+				},
+				{
+					"id": "make-the-gallery-wider",
+					"content": "Make the gallery wider"
+				},
+				{
+					"id": "move-the-logos-left-center-or-right",
+					"content": "Move the logos left, center or right"
+				},
+				{
+					"id": "on-a-phone",
+					"content": "On a phone"
+				}
+			]
+		}
+	},
+	{
+		"title": "Set up a marquee",
+		"description": "Let the logos scroll in an endless loop.",
+		"url": "/marquee/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: scroll carousel pause speed loop"
+				},
+				{
+					"content": "This page is for site owners and editors."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Click the gallery and open the settings sidebar."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Under **Layout**, choose **Marquee**. In the editor the logos stay still, so that you can click them. A pause icon shows below them."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Set **Speed**, about this many pixels per second, from 10 to 200. It starts at 40."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Turn on **Reverse direction** to move the logos to the right instead of the left."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Save, and open the page. The logos scroll, and fade out at both ends."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "A few logos repeat to fill the loop. In a very wide gallery with only a few logos, the space between them can be larger than **Spacing**."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "A button below the logos stops them and starts them again, by touch, mouse or keyboard."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "The logos also stop:"
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "while the pointer of a mouse or trackpad is over them;"
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "when someone reaches a linked logo with the Tab key. That logo is brought into view."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "**Show pause button** is on by default. People need a way to stop things that move, so turn it off only when your page offers another way."
+				},
+				{
+					"heading": "visitors-who-ask-for-less-motion",
+					"content": "Some people set their device to reduce motion. They see the logos in wrapping rows, standing still, with no button. Feed readers get wrapping rows too."
+				}
+			],
+			"headings": [
+				{
+					"id": "turn-it-on",
+					"content": "Turn it on"
+				},
+				{
+					"id": "the-pause-button",
+					"content": "The pause button"
+				},
+				{
+					"id": "visitors-who-ask-for-less-motion",
+					"content": "Visitors who ask for less motion"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change size and spacing",
+		"description": "Make the logos bigger or smaller, and set the space between them.",
+		"url": "/sizing/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: big small gap mobile"
+				},
+				{
+					"content": "This page is for site owners and editors."
+				},
+				{
+					"heading": "change-the-size",
+					"content": "Click the gallery and open the settings sidebar."
+				},
+				{
+					"heading": "change-the-size",
+					"content": "Move **Size**, from 8 to 256. It starts at 48. All the logos grow or shrink together."
+				},
+				{
+					"heading": "change-the-spacing",
+					"content": "Move **Spacing**, from 0 to 128 pixels. It starts at 32."
+				},
+				{
+					"heading": "change-the-spacing",
+					"content": "Save the page."
+				},
+				{
+					"heading": "change-the-spacing",
+					"content": "The space between wrapping rows is the same as between logos."
+				},
+				{
+					"heading": "on-small-screens",
+					"content": "On screens up to 600px wide, **Size** and **Spacing** drop to 80%."
+				},
+				{
+					"heading": "on-small-screens",
+					"content": "To choose another size:"
+				},
+				{
+					"heading": "on-small-screens",
+					"content": "Set **Size on small screens**. The spacing follows that size, and never grows past **Spacing**."
+				},
+				{
+					"heading": "on-small-screens",
+					"content": "To go back to 80%, choose **Reset**."
+				},
+				{
+					"heading": "on-small-screens",
+					"content": "One logo that looks wrong is another matter: see How the sizing works."
+				}
+			],
+			"headings": [
+				{
+					"id": "change-the-size",
+					"content": "Change the size"
+				},
+				{
+					"id": "change-the-spacing",
+					"content": "Change the spacing"
+				},
+				{
+					"id": "on-small-screens",
+					"content": "On small screens"
+				}
+			]
+		}
+	},
+	{
+		"title": "How the sizing works",
+		"description": "Why the logos have different widths and heights, and what to do when one looks wrong.",
+		"url": "/how-sizing-works/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: too big too small balance measure"
+				},
+				{
+					"content": "This page is for site owners and editors."
+				},
+				{
+					"content": "Logos of the same height do not look the same size. A long name looks huge next to a round badge. So the block gives each logo about the same area, then adjusts it:"
+				},
+				{
+					"content": "**Shape.** A wide logo gets wider and lower. A tall one gets taller and narrower."
+				},
+				{
+					"content": "**Ink.** A solid, heavy logo is drawn a little smaller. A thin, airy one is drawn a little bigger."
+				},
+				{
+					"content": "**Empty space.** Transparent space around the artwork is ignored."
+				},
+				{
+					"content": "**Balance.** A logo with more ink at the top or the bottom moves a little, so that the row looks level."
+				},
+				{
+					"content": "**Size** is therefore not a height or a width. It is roughly the side of the square that an average logo would fill. At 48, a solid circle shows about 40 pixels across, and a long name can show 106 pixels wide and 21 high."
+				},
+				{
+					"content": "The editor measures a logo when you add it. Visitors get the result."
+				},
+				{
+					"heading": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "| What you see                   | Likely reason                            | What to do                                        |\n| ------------------------------ | ---------------------------------------- | ------------------------------------------------- |\n| A thin or light logo looks big | It has little ink, so it is drawn bigger | Use a bolder version of the logo, if there is one |",
+					"table": "table-0"
+				},
+				{
+					"heading": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "| What you see                        | Likely reason                                    | What to do                                        |\n| ----------------------------------- | ------------------------------------------------ | ------------------------------------------------- |\n| A tall logo stands above the others | It has the same area as they do, so it is taller | Use the wide version of the logo, if there is one |",
+					"table": "table-0"
+				},
+				{
+					"heading": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "| What you see                         | Likely reason                                                  | What to do                    |\n| ------------------------------------ | -------------------------------------------------------------- | ----------------------------- |\n| A logo is much smaller than the rest | The file has a faint shadow or stray dots far from the artwork | Trim the file, and replace it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "| What you see                 | Likely reason                   | What to do            |\n| ---------------------------- | ------------------------------- | --------------------- |\n| A logo sits in a visible box | The file has a solid background | Use a transparent PNG |",
+					"table": "table-0"
+				},
+				{
+					"heading": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "| What you see                         | Likely reason                        | What to do       |\n| ------------------------------------ | ------------------------------------ | ---------------- |\n| It was right before the file changed | The old measurements are still there | Measure it again |",
+					"table": "table-0"
+				},
+				{
+					"heading": "size-one-logo-differently",
+					"content": "The block has no size setting for a single logo. Someone who writes CSS can scale one logo."
+				}
+			],
+			"headings": [
+				{
+					"id": "why-does-a-logo-look-too-big-or-too-small",
+					"content": "Why does a logo look too big or too small?"
+				},
+				{
+					"id": "size-one-logo-differently",
+					"content": "Size one logo differently"
+				}
+			]
+		}
+	},
+	{
+		"title": "Show logos in one color",
+		"description": "Make every logo gray, or white for a dark section.",
+		"url": "/one-color-logos/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: duotone white gray dark section"
+				},
+				{
+					"content": "This page is for site owners and editors. The tool is WordPress's **Duotone**, which repaints pictures with two colors. Your files do not change."
+				},
+				{
+					"heading": "gray-logos",
+					"content": "Click the gallery."
+				},
+				{
+					"heading": "gray-logos",
+					"content": "Choose **Apply duotone filter** in the toolbar."
+				},
+				{
+					"heading": "gray-logos",
+					"content": "Choose **Grayscale** or **Black and white**. Your theme decides which one is there. The logos turn to shades of gray."
+				},
+				{
+					"heading": "white-logos-on-a-dark-section",
+					"content": "Click the gallery and choose **Apply duotone filter** in the toolbar."
+				},
+				{
+					"heading": "white-logos-on-a-dark-section",
+					"content": "Open **Shadows** and pick white."
+				},
+				{
+					"heading": "white-logos-on-a-dark-section",
+					"content": "Open **Highlights** and pick white. All the logos turn white."
+				},
+				{
+					"heading": "white-logos-on-a-dark-section",
+					"content": "This works for single-color logos with a transparent background. A logo with a solid background turns into a white box. White details inside a dark shape, such as a letter on a round badge, take the same color as the shape and disappear. Your theme decides which colors are on offer, and whether **Shadows** and **Highlights** are there at all."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "The gallery has no background color of its own."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "Click the gallery, open **Options** and choose **Group**."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "With the Group selected, choose **Color** under **Background** in the sidebar and pick a dark color. In WordPress 7.0, it is **Background** under **Color**."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "To go back, choose **Apply duotone filter**, then **Clear**."
+				}
+			],
+			"headings": [
+				{
+					"id": "gray-logos",
+					"content": "Gray logos"
+				},
+				{
+					"id": "white-logos-on-a-dark-section",
+					"content": "White logos on a dark section"
+				},
+				{
+					"id": "the-dark-section-itself",
+					"content": "The dark section itself"
+				}
+			]
+		}
+	},
+	{
+		"title": "Markup and CSS",
+		"description": "What the block prints, and the classes and custom properties you can style.",
+		"url": "/develop/markup-and-css/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: classes custom properties html"
+				},
+				{
+					"content": "This page is for developers and for people who build sites with the block. Style with CSS has examples. Names of classes and properties can change between versions, so look at the changelog before you update."
+				},
+				{
+					"heading": "markup",
+					"content": "PHP prints the gallery. There is no front-end JavaScript. A wrapping gallery with one linked logo looks like this, with addresses and `srcset` shortened:"
+				},
+				{
+					"heading": "markup",
+					"content": "The real output has no white space between items, because they are inline boxes."
+				},
+				{
+					"heading": "markup",
+					"content": "A marquee wraps the list in `__viewport` and `__track`, adds copies of the list with `aria-hidden=\"true\"`, and ends with the pause button: a `label` that holds a checkbox and two icons."
+				},
+				{
+					"heading": "classes",
+					"content": "All names below start with `wp-block-simple-logo-gallery`."
+				},
+				{
+					"heading": "classes",
+					"content": "| Class           | On          |\n| --------------- | ----------- |\n| `-logo-gallery` | The gallery |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| Class              | On                     |\n| ------------------ | ---------------------- |\n| `__list`, `__item` | The list and each logo |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| Class    | On                        |\n| -------- | ------------------------- |\n| `__link` | The link of a linked logo |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| Class               | On                              |\n| ------------------- | ------------------------------- |\n| `__logo`, `__image` | The box of a logo and its `img` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| Class                              | On           |\n| ---------------------------------- | ------------ |\n| `__viewport`, `__track`, `__pause` | Marquee only |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| Class                         | On                      |\n| ----------------------------- | ----------------------- |\n| `__pause-icon`, `__play-icon` | The icons in the button |",
+					"table": "table-0"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class                                                      | Meaning        |\n| ---------------------------------------------------------------- | -------------- |\n| `is-justified-left`, `is-justified-center`, `is-justified-right` | On the gallery |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class     | Meaning                |\n| --------------- | ---------------------- |\n| `is-single-row` | The **One row** layout |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class                               | Meaning                                  |\n| ----------------------------------------- | ---------------------------------------- |\n| `is-layout-marquee`, `is-marquee-reverse` | The **Marquee** layout and its direction |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class  | Meaning                                                                                                                                                  |\n| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `is-cropped` | On `__logo`: transparent space is cut away, except for 1.5px on each side. Browsers round the edge of a crop to whole pixels and would cut into the logo |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class     | Meaning                       |\n| --------------- | ----------------------------- |\n| `is-unmeasured` | On `__item`: no size is known |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "The gallery and each logo also take the classes typed under **Advanced**, **Additional CSS class(es)**."
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property                  | Set on          | What it is               |\n| ------------------------- | --------------- | ------------------------ |\n| `--slg-size`, `--slg-gap` | Gallery, inline | **Size** and **Spacing** |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property                        | Set on          | What it is                                 |\n| ------------------------------- | --------------- | ------------------------------------------ |\n| `--slg-size-sm`, `--slg-gap-sm` | Gallery, inline | Only when **Size on small screens** is set |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property                                  | Set on              | What it is                             |\n| ----------------------------------------- | ------------------- | -------------------------------------- |\n| `--slg-current-size`, `--slg-current-gap` | Gallery, stylesheet | The values in use at this screen width |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property      | Set on          | What it is      |\n| ------------- | --------------- | --------------- |\n| `--slg-count` | Gallery, inline | Number of logos |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property             | Set on       | What it is                                 |\n| -------------------- | ------------ | ------------------------------------------ |\n| `--slg-w`, `--slg-h` | Logo, inline | Width and height, as multiples of the size |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property   | Set on       | What it is                        |\n| ---------- | ------------ | --------------------------------- |\n| `--slg-dy` | Logo, inline | Move up, as a share of the height |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property     | Set on  | What it is                                        |\n| ------------ | ------- | ------------------------------------------------- |\n| `--slg-fade` | Marquee | Width of the fade at each end, 1.5 times the size |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property                                         | Set on          | What it is                                    |\n| ------------------------------------------------ | --------------- | --------------------------------------------- |\n| `--slg-marquee-duration`, `--slg-marquee-repeat` | Marquee, inline | Seconds for one loop, and copies in each half |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "Some themes style the lists in a post with a selector that beats one class. Under Astra and Kadence, the plugin then uses two classes too:"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Where | What                           | When                                                                                             |\n| ----- | ------------------------------ | ------------------------------------------------------------------------------------------------ |\n| Astra | Margin and padding of `__list` | Only when Astra prints its own list styles. It does for sites that started with Astra 4 or later |",
+					"table": "table-3"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Where | What                      | When                                                |\n| ----- | ------------------------- | --------------------------------------------------- |\n| Astra | Bottom margin of `__item` | Only on pages where Astra prints its comment styles |",
+					"table": "table-3"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Where   | What                                | When            |\n| ------- | ----------------------------------- | --------------- |\n| Kadence | Margin and left padding of `__list` | In post content |",
+					"table": "table-3"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "Where a row applies, change that property with a selector that has at least two classes. Elsewhere one class is enough."
+				},
+				{
+					"heading": "custom-properties",
+					"content": "An inline value beats your stylesheet unless you use `!important`. To change sizes by screen width, set `--slg-current-size` and `--slg-current-gap` in your own media query."
+				}
+			],
+			"headings": [
+				{
+					"id": "markup",
+					"content": "Markup"
+				},
+				{
+					"id": "classes",
+					"content": "Classes"
+				},
+				{
+					"id": "custom-properties",
+					"content": "Custom properties"
+				}
+			]
+		}
+	},
+	{
+		"title": "Style with CSS",
+		"description": "Change what the settings do not cover.",
+		"url": "/develop/style-with-css/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: bigger logo fade recipe"
+				},
+				{
+					"content": "This page is for developers and for people who build sites with the block. Markup and CSS lists the classes and properties."
+				},
+				{
+					"heading": "add-your-css",
+					"content": "In a block theme, go to **Appearance**, **Editor**, **Styles**."
+				},
+				{
+					"heading": "add-your-css",
+					"content": "Open the **More** menu and choose **Additional CSS**."
+				},
+				{
+					"heading": "add-your-css",
+					"content": "Type your CSS and save."
+				},
+				{
+					"heading": "add-your-css",
+					"content": "You can also use your theme's stylesheet."
+				},
+				{
+					"heading": "make-one-logo-bigger",
+					"content": "Click the logo and open **Advanced** in the sidebar."
+				},
+				{
+					"heading": "make-one-logo-bigger",
+					"content": "Type `is-larger` under **Additional CSS class(es)**."
+				},
+				{
+					"heading": "make-one-logo-bigger",
+					"content": "Add this to your CSS:"
+				},
+				{
+					"heading": "make-one-logo-bigger",
+					"content": "The logo grows in place. The others do not move to make room, so keep the number small."
+				},
+				{
+					"heading": "change-a-linked-logo-on-hover",
+					"content": "Use the link in your selector. The image inside a link does not take the pointer, so `__image:hover` does nothing there. This shows linked logos in gray until someone points at them:"
+				},
+				{
+					"heading": "add-a-shadow-or-a-border",
+					"content": "Put it on `__item`, which is as big as the logo. A shadow on `__image` does not show on a logo with transparent space cut away."
+				},
+				{
+					"heading": "remove-the-fade-of-a-marquee",
+					"content": "Click the gallery and give it the class `no-fade` under **Advanced**."
+				},
+				{
+					"heading": "remove-the-fade-of-a-marquee",
+					"content": "Add this to your CSS:"
+				},
+				{
+					"heading": "change-the-output-in-php",
+					"content": "The plugin has no hooks of its own. WordPress's `render_block` filters apply, such as `render_block_simple-logo-gallery/logo-gallery`."
+				}
+			],
+			"headings": [
+				{
+					"id": "add-your-css",
+					"content": "Add your CSS"
+				},
+				{
+					"id": "make-one-logo-bigger",
+					"content": "Make one logo bigger"
+				},
+				{
+					"id": "change-a-linked-logo-on-hover",
+					"content": "Change a linked logo on hover"
+				},
+				{
+					"id": "add-a-shadow-or-a-border",
+					"content": "Add a shadow or a border"
+				},
+				{
+					"id": "remove-the-fade-of-a-marquee",
+					"content": "Remove the fade of a marquee"
+				},
+				{
+					"id": "change-the-output-in-php",
+					"content": "Change the output in PHP"
+				}
+			]
+		}
+	},
+	{
+		"title": "Stored data and compatibility",
+		"description": "What the block saves, how PHP turns it into a page, and where it runs.",
+		"url": "/develop/data/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: attributes compatibility browsers uninstall"
+				},
+				{
+					"content": "This page is for developers."
+				},
+				{
+					"heading": "in-the-post",
+					"content": "A gallery is a block with one inner block for each logo:"
+				},
+				{
+					"heading": "in-the-post",
+					"content": "Only these comments are saved, so nothing shows without the plugin. The plugin adds no options, tables or post meta."
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute | Value                      |\n| --------- | -------------------------- |\n| `layout`  | `wrap`, `row` or `marquee` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute  | Value                |\n| ---------- | -------------------- |\n| `baseSize` | 8 to 256, default 48 |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute        | Value                             |\n| ---------------- | --------------------------------- |\n| `baseSizeMobile` | Same limits, absent for automatic |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute | Value                                                     |\n| --------- | --------------------------------------------------------- |\n| `gap`     | 0 to 128. New galleries are saved with 32. Without it, 16 |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute       | Value                                 |\n| --------------- | ------------------------------------- |\n| `justification` | `left`, `center` (default) or `right` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute      | Value                                   |\n| -------------- | --------------------------------------- |\n| `marqueeSpeed` | 10 to 200 pixels per second, default 40 |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute                              | Value                                |\n| -------------------------------------- | ------------------------------------ |\n| `marqueeReverse`, `marqueePauseButton` | Booleans, default `false` and `true` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute    | Value              |\n| ------------ | ------------------ |\n| `linkTarget` | `_blank`, or empty |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute            | Value                                       |\n| -------------------- | ------------------------------------------- |\n| `singleRow`, `logos` | Read from galleries saved by older versions |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "A number outside its limits is brought to the nearest one."
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute   | Value                                            |\n| ----------- | ------------------------------------------------ |\n| `id`, `url` | The image. A logo without a `url` is not printed |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                                                                  |\n| --------- | ---------------------------------------------------------------------- |\n| `alt`     | Used when the image never had an alternative text in the Media Library |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value    |\n| --------- | -------- |\n| `href`    | The link |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                           |\n| --------- | ------------------------------- |\n| `w`, `h`  | Size as multiples of `baseSize` |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                                                                 |\n| --------- | --------------------------------------------------------------------- |\n| `crop`    | Box around the artwork: x, y, width and height as shares of the image |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                                         |\n| --------- | --------------------------------------------- |\n| `dy`      | Vertical move that lines up the visual center |",
+					"table": "table-1"
+				},
+				{
+					"heading": "measuring",
+					"content": "The editor measures a logo with logo-soup when it has no size, and again on **Measure logos again**. An image with a solid background gets no `crop` and no `dy`. If the browser may not read the pixels of an image, only its width and height are used. **Measure logos again** measures the file that the Media Library has now. While the address of a file stays the same, a size that was measured from its pixels is not replaced by one from its width and height."
+				},
+				{
+					"heading": "measuring",
+					"content": "Galleries saved by version 1 have no measurements. They are sized from the dimensions of the attachment until the post is saved in the editor."
+				},
+				{
+					"heading": "finding-the-image",
+					"content": "PHP prefers the attachment to the saved values, so a change in the Media Library shows without a new save. The attachment is used only when it matches the saved `url`: the same address, or the same file name once the folder, format, size (`-300x75`), `-scaled`, `-rotated` and edit marks are left out. Anything else, such as an ID that belongs to an unrelated image after content was copied from another site, falls back to the saved `url` and `alt`."
+				},
+				{
+					"heading": "compatibility",
+					"content": "WordPress 7.0 or later, PHP 8.3 or later."
+				},
+				{
+					"heading": "compatibility",
+					"content": "Works in the block editor, with block themes and classic themes."
+				},
+				{
+					"heading": "compatibility",
+					"content": "Right-to-left sites get their own stylesheet. A marquee moves the same way there."
+				},
+				{
+					"heading": "compatibility",
+					"content": "In feeds, a marquee is printed as a wrapping list, so each logo appears once."
+				},
+				{
+					"heading": "compatibility",
+					"content": "Both blocks declare support for client-side navigation with the Interactivity API."
+				},
+				{
+					"heading": "compatibility",
+					"content": "The marquee's pause button and its keyboard handling need a browser with `:has()`: Chrome or Edge 105, Safari 15.4, Firefox 121, or later."
+				},
+				{
+					"heading": "compatibility",
+					"content": "The front end loads a small stylesheet, on pages that use the block, and no scripts."
+				}
+			],
+			"headings": [
+				{
+					"id": "in-the-post",
+					"content": "In the post"
+				},
+				{
+					"id": "gallery-attributes",
+					"content": "Gallery attributes"
+				},
+				{
+					"id": "logo-attributes",
+					"content": "Logo attributes"
+				},
+				{
+					"id": "measuring",
+					"content": "Measuring"
+				},
+				{
+					"id": "finding-the-image",
+					"content": "Finding the image"
+				},
+				{
+					"id": "compatibility",
+					"content": "Compatibility"
+				}
+			]
+		}
+	},
+	{
+		"title": "Contribute",
+		"description": "Report a problem, fix one, or make the documentation better.",
+		"url": "/contribute/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: bug issue pull request help"
+				},
+				{
+					"content": "Simple Logo Gallery is free software. Help is welcome, and small things count."
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "Open an issue. These help most:"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "what you did, what you expected and what happened;"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "your versions of WordPress, PHP and the plugin;"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "your theme and your browser;"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "a picture of the problem, and the logo file if you can share it."
+				},
+				{
+					"heading": "fix-the-documentation",
+					"content": "Every page is a file in `docs/`. Write short sentences in US English, and use the words that are on the screen. A change to what people see changes its page in the same pull request."
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "Before a larger change, open an issue. It saves you work that may not fit."
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "The README says how to build the plugin, run the checks and find your way around the code."
+				},
+				{
+					"heading": "commit-messages",
+					"content": "They follow Conventional Commits, because the version number and the changelog come from them: `fix:` for a fix, `feat:` for something new, `docs:` for documentation."
+				},
+				{
+					"heading": "license",
+					"content": "Simple Logo Gallery is under the GNU GPL, version 2 or later. What you contribute is under the same license."
+				}
+			],
+			"headings": [
+				{
+					"id": "report-a-problem",
+					"content": "Report a problem"
+				},
+				{
+					"id": "fix-the-documentation",
+					"content": "Fix the documentation"
+				},
+				{
+					"id": "change-the-plugin",
+					"content": "Change the plugin"
+				},
+				{
+					"id": "commit-messages",
+					"content": "Commit messages"
+				},
+				{
+					"id": "license",
+					"content": "License"
+				}
+			]
+		}
+	},
+	{
+		"title": "Changelog",
+		"description": "What changed in each version.",
+		"url": "/changelog/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: version release"
+				}
+			],
+			"headings": []
+		}
+	}
+]
