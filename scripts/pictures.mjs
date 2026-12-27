@@ -287,7 +287,7 @@ await picture( 'layouts-2', ( path ) => look( 'look-wrap', 390, async ( page ) =
 } ) );
 
 await picture( 'marquee-1', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
-	await insert( content.gallery, { layout: 'marquee' } );
+	await insert( content.gallery, { layout: 'marquee', marqueePauseButton: false } );
 	await select( GALLERY );
 	const panel = page.locator( '.interface-complementary-area .components-panel__body' ).filter( { has: page.getByRole( 'button', { name: 'Settings', exact: true } ) } );
 	await panel.scrollIntoViewIfNeeded();
