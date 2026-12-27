@@ -1,0 +1,18 @@
+---
+// One logo, with the markup that the PHP of the plugin prints. A copy is one of the repeats that make a marquee loop, so it has no alternative text.
+import logos from '../../generated/data/logos.json';
+
+const files = import.meta.glob< string >( '../logos/*.svg', { eager: true, query: '?url', import: 'default' } );
+type Props = { logo: ( typeof logos )[ number ]; copy?: boolean; as?: 'li' | 'div' };
+const { logo, copy = false, as: Tag = 'li' } = Astro.props;
+const [ x, y, w, h ] = logo.crop;
+const percent = ( value: number ) => Math.round( value * 100000 ) / 1000 + '%';
+const size = `--slg-w:${ logo.w };--slg-h:${ logo.h }` + ( logo.dy ? ';--slg-dy:' + logo.dy : '' );
+const image = `width:${ percent( 1 / w ) };height:${ percent( 1 / h ) };left:${ percent( -x / w ) };top:${ percent( -y / h ) }`;
+---
+
+<Tag class="wp-block-simple-logo-gallery__item" data-crop={ logo.crop.join( ' ' ) } style={ size }>
+	<span class="wp-block-simple-logo-gallery__logo is-cropped">
+		<img class="wp-block-simple-logo-gallery__image" src={ files[ `../logos/${ logo.name }.svg` ] } alt={ copy ? '' : logo.name[ 0 ].toUpperCase() + logo.name.slice( 1 ) } style={ image } />
+	</span>
+</Tag>

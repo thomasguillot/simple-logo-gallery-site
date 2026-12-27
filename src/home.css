@@ -1,0 +1,24 @@
+.wp-block-simple-logo-gallery__image { filter: invert(1); }
+.is-same-height .wp-block-simple-logo-gallery__logo { overflow: visible; }
+.is-same-height .wp-block-simple-logo-gallery__image { height: var(--slg-current-size) !important; left: auto !important; max-width: none; top: auto !important; width: auto !important; }
+.logo-stage { align-content: center; display: grid; gap: clamp(2rem, 6vw, 4rem); justify-items: center; min-height: clamp(16rem, 40vw, 30rem); }
+.logo-stage > *, .logo-bench > * { min-width: 0; }
+.logo-stage > div, .logo-bench > div { width: 100%; }
+.logo-sheet { --slg-size: clamp(26px, 3.3vw, 46px); background: var(--border); border: var(--card-line); border-radius: var(--radius-card); display: grid; gap: 1px; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; overflow: hidden; padding: 0; }
+.logo-sheet > li { background: var(--background); display: grid; grid-template: 1fr auto auto / minmax(0, 1fr); justify-items: center; min-height: clamp(10rem, 18vw, 15rem); padding: 1rem; }
+.logo-sheet > li > div { align-content: center; display: grid; width: 100%; }
+.logo-sheet i { border: 1px solid var(--muted-foreground); border-block-start: 0; height: 7px; margin-block-end: 0.75rem; max-width: 100%; width: calc(var(--slg-size) * var(--w)); }
+.logo-sheet p { color: var(--muted-foreground); display: flex; flex-wrap: wrap; font-size: 0.8125rem; font-variant-numeric: tabular-nums; gap: 0 0.5rem; justify-content: space-between; width: 100%; }
+.logo-sheet span { white-space: nowrap; }
+.logo-sheet b { color: var(--foreground); font-weight: 400; }
+.logo-bench { align-items: center; border: var(--card-line); border-radius: var(--radius-card); display: grid; grid-template-columns: minmax(0, 1fr); min-height: 16rem; padding: 2.5rem clamp(1rem, 3vw, 2rem); }
+.logo-controls { align-items: center; display: flex; flex-wrap: wrap; font-size: var(--item-size); gap: 1rem 2.5rem; margin-block-start: 1.5rem; }
+.logo-controls > label { align-items: center; display: grid; gap: 0.75rem; grid-template-columns: auto minmax(7rem, 12rem) 3.5ch; }
+.logo-controls output { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.logo-controls input[type="range"] { accent-color: var(--foreground); margin: 0; width: 100%; }
+@media (min-width: 60rem) {
+	.logo-sheet { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media print {
+	.wp-block-simple-logo-gallery__image { filter: none !important; }
+}

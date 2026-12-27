@@ -1,0 +1,28 @@
+---
+// A gallery as the block prints it, styled by the stylesheet of the plugin. With copies it can also be a marquee.
+import '../../generated/styles/logo-gallery-block.css';
+import LogoItem from './LogoItem.astro';
+import logos from '../../generated/data/logos.json';
+
+const { id, style, copies = 0 } = Astro.props;
+const block = 'wp-block-simple-logo-gallery';
+const icon = { viewBox: '0 0 24 24', width: 24, height: 24, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'aria-hidden': 'true' } as const;
+---
+
+<div id={ id } class={ block + '-logo-gallery is-justified-center' } style={ `--slg-count:${ logos.length };${ style }` }>
+	{ copies ? (
+		<Fragment>
+			<div class={ block + '__viewport' }>
+				<div class={ block + '__track' }>
+					<ul class={ block + '__list' } role="list">{ logos.map( ( logo ) => <LogoItem logo={ logo } /> ) }</ul>
+					{ Array.from( { length: copies } ).map( () => <ul class={ block + '__list' } aria-hidden="true">{ logos.map( ( logo ) => <LogoItem logo={ logo } copy /> ) }</ul> ) }
+				</div>
+			</div>
+			<label class={ block + '__pause' }>
+				<input type="checkbox" aria-label="Pause logos" />
+				<svg class={ block + '__pause-icon' } { ...icon }><path d="M7.75 7.25V16.75H9.25V7.25H7.75Z" /><path d="M14.75 7.25V16.75H16.25V7.25H14.75Z" /></svg>
+				<svg class={ block + '__play-icon' } { ...icon }><path d="M8.25 16.75L15.25 12L8.25 7.25L8.25 16.75Z" fill="currentColor" /></svg>
+			</label>
+		</Fragment>
+	) : <ul class={ block + '__list' } role="list">{ logos.map( ( logo ) => <LogoItem logo={ logo } /> ) }</ul> }
+</div>
