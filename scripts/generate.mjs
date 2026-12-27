@@ -11,13 +11,13 @@ needFiles( { [ name ]: [ name + '.php', 'readme.txt', 'src/block.json', 'src/sty
 const plugin = folderOf( name );
 const { save, saveFont, write } = collect();
 const { colors, design } = completeLook( look );
-const font = saveFont( join( root, 'src/fonts/bricolage-grotesque.woff2' ), join( root, 'src/fonts/OFL.txt' ), 'bricolage-grotesque' );
+const font = saveFont( join( root, 'src/fonts/inter.woff2' ), join( root, 'src/fonts/OFL.txt' ), 'inter' );
 
 save( 'data/product.json', { ...pluginFacts( plugin, name + '.php' ), layouts: json( plugin, 'src/block.json' ).attributes.layout.enum } );
 save( 'data/logos.json', json( plugin, 'site/src/data/logos.json' ) );
 save( 'styles/logo-gallery-block.css', notice( 'the plugin' ) + sass( plugin, 'src/style.scss' ) + '\n' );
 save( 'styles/look.css', notice( 'look.mjs' )
-	+ rules( '@font-face', [ [ 'font-family', '"Bricolage Grotesque"' ], [ 'font-weight', '200 800' ], [ 'font-display', 'swap' ], [ 'src', `url("${ font }") format("woff2")` ] ] )
+	+ rules( '@font-face', [ [ 'font-family', '"Inter Variable"' ], [ 'font-weight', '100 900' ], [ 'font-display', 'swap' ], [ 'src', `url("${ font }") format("woff2")` ] ] )
 	+ rules( ':root', [ [ 'color-scheme', 'dark' ] ] )
 	+ tokenRules( { ...design, ...colors } ) );
 write( [ name ] );

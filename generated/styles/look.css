@@ -1,9 +1,9 @@
 /* Written from look.mjs. Do not edit. */
 @font-face {
-	font-family: "Bricolage Grotesque";
-	font-weight: 200 800;
+	font-family: "Inter Variable";
+	font-weight: 100 900;
 	font-display: swap;
-	src: url("/fonts/bricolage-grotesque.woff2") format("woff2");
+	src: url("/fonts/inter.woff2") format("woff2");
 }
 :root {
 	color-scheme: dark;
@@ -11,7 +11,7 @@
 :root {
 	--foot-name-height: 22rem;
 	--header-lip: none;
-	--font-text: "Bricolage Grotesque", system-ui, sans-serif;
+	--font-text: "Inter Variable", system-ui, sans-serif;
 	--font-ui: var(--font-text);
 	--font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--text-size: 1.0625rem;
@@ -37,8 +37,8 @@
 	--h3-size: 1.3125rem;
 	--h4-size: 1.125rem;
 	--wordmark-font: var(--font-text);
-	--wordmark-weight: 600;
-	--wordmark-tracking: 0;
+	--wordmark-weight: 900;
+	--wordmark-tracking: -0.02em;
 	--wordmark-case: none;
 	--wordmark-size: 1.0625rem;
 	--wordmark-background: transparent;
