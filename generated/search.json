@@ -577,7 +577,7 @@
 				},
 				{
 					"heading": "what-the-block-does",
-					"content": "A marquee has a pause button that works with the keyboard. Its name is **Pause logos**."
+					"content": "A marquee has a pause button for the keyboard and screen readers. Its name is **Pause logos**. In a gallery that you add in the editor, others see it only when you turn it on."
 				},
 				{
 					"heading": "what-the-block-does",
@@ -593,7 +593,7 @@
 				},
 				{
 					"heading": "what-is-up-to-you",
-					"content": "The pause button: keep it on, unless the page has another way to stop the movement."
+					"content": "The pause button of a marquee. Turn on **Show pause button**, unless the page has another way to stop the movement. Without it, people who use touch cannot stop the logos, and the marquee does not fully meet WCAG 2.2.2."
 				}
 			],
 			"headings": [
@@ -792,7 +792,7 @@
 				},
 				{
 					"heading": "the-marquee-does-not-move",
-					"content": "The pointer is over the logos, or the pause button is on."
+					"content": "The pointer is over the logos, or they were paused with the button."
 				},
 				{
 					"heading": "the-upload-is-refused",
@@ -940,7 +940,7 @@
 				},
 				{
 					"heading": "move-the-logos-left-center-or-right",
-					"content": "In a marquee this places the pause button, and the logos of visitors who ask for less motion."
+					"content": "In a marquee this only places the logos of visitors who ask for less motion."
 				},
 				{
 					"heading": "on-a-phone",
@@ -985,7 +985,7 @@
 				},
 				{
 					"heading": "turn-it-on",
-					"content": "Under **Layout**, choose **Marquee**. In the editor the logos stay still, so that you can click them. A pause icon shows below them."
+					"content": "Under **Layout**, choose **Marquee**. In the editor the logos stay still, so that you can click them."
 				},
 				{
 					"heading": "turn-it-on",
@@ -1005,7 +1005,27 @@
 				},
 				{
 					"heading": "the-pause-button",
-					"content": "A button below the logos stops them and starts them again, by touch, mouse or keyboard."
+					"content": "A small button at the end of the row stops the logos and starts them again, by touch, mouse or keyboard. On right-to-left sites it is at the left."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "A gallery that you add in the editor does not show it. Turn on **Show pause button** to show it to everybody. Some visitors cannot read or use a page while something on it keeps moving, and accessibility rules such as WCAG 2.2.2 ask for a way to stop it."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "When the setting is off:"
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "Someone who uses the Tab key still reaches the button, after the last linked logo. It shows while it has the focus, and stays while the logos are paused. Screen readers find it too. In Safari, reaching links and buttons can take Option and Tab."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "Someone who uses only touch cannot stop the logos, and with a mouse they stop only under the pointer. This does not fully meet WCAG 2.2.2."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "A gallery saved without this setting shows the button. That is one from before new galleries started with it off, or one written by hand or by code."
 				},
 				{
 					"heading": "the-pause-button",
@@ -1017,11 +1037,7 @@
 				},
 				{
 					"heading": "the-pause-button",
-					"content": "when someone reaches a linked logo with the Tab key. That logo is brought into view."
-				},
-				{
-					"heading": "the-pause-button",
-					"content": "**Show pause button** is on by default. People need a way to stop things that move, so turn it off only when your page offers another way."
+					"content": "when someone reaches a linked logo with the Tab key. That logo is brought into view, or as much of it as fits."
 				},
 				{
 					"heading": "visitors-who-ask-for-less-motion",
@@ -1283,7 +1299,7 @@
 				},
 				{
 					"heading": "markup",
-					"content": "A marquee wraps the list in `__viewport` and `__track`, adds copies of the list with `aria-hidden=\"true\"`, and ends with the pause button: a `label` that holds a checkbox and two icons."
+					"content": "A marquee wraps the list in `__viewport` and `__track`, adds copies of the list with `aria-hidden=\"true\"`, and ends with the pause button: a `label` that holds a checkbox and two icons. It is always printed, also when only the keyboard shows it."
 				},
 				{
 					"heading": "classes",
@@ -1332,6 +1348,11 @@
 				{
 					"heading": "classes",
 					"content": "| State class                               | Meaning                                  |\n| ----------------------------------------- | ---------------------------------------- |\n| `is-layout-marquee`, `is-marquee-reverse` | The **Marquee** layout and its direction |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class     | Meaning                                                             |\n| --------------- | ------------------------------------------------------------------- |\n| `is-focus-only` | On `__pause`: hidden until it has the focus or the logos are paused |",
 					"table": "table-1"
 				},
 				{
@@ -1577,7 +1598,12 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute                              | Value                                |\n| -------------------------------------- | ------------------------------------ |\n| `marqueeReverse`, `marqueePauseButton` | Booleans, default `false` and `true` |",
+					"content": "| Attribute        | Value                    |\n| ---------------- | ------------------------ |\n| `marqueeReverse` | Boolean, default `false` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute            | Value                                                                                             |\n| -------------------- | ------------------------------------------------------------------------------------------------- |\n| `marqueePauseButton` | Whether everybody sees the pause button. New galleries are saved with `false`. Without it, `true` |",
 					"table": "table-0"
 				},
 				{

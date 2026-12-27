@@ -171,11 +171,13 @@
 
 .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause {
   position: relative;
+  grid-area: 1/2;
   place-items: center;
   box-sizing: border-box;
-  width: 44px;
-  height: 44px;
-  margin: 12px auto 0;
+  width: 32px;
+  height: 32px;
+  margin-block: -16px;
+  margin-inline: 8px 0;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -193,6 +195,18 @@
   outline: 2px solid currentcolor;
   outline-offset: -2px;
 }
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause.is-focus-only {
+  grid-area: 1/1;
+  justify-self: end;
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause.is-focus-only:not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause.is-focus-only:has(:checked) {
+  opacity: 1;
+  pointer-events: auto;
+}
 .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause input {
   position: absolute;
   inset: 0;
@@ -205,8 +219,8 @@
 .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause svg {
   display: block;
   grid-area: 1/1;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   fill: none;
   pointer-events: none;
 }
@@ -215,27 +229,28 @@
   display: none;
 }
 
-.wp-block-simple-logo-gallery-logo-gallery.is-justified-left .wp-block-simple-logo-gallery__pause {
-  margin-left: 0;
-}
-
-.wp-block-simple-logo-gallery-logo-gallery.is-justified-right .wp-block-simple-logo-gallery__pause {
-  margin-right: 0;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .is-layout-flex > .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee {
     width: 100%;
   }
   .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee {
     --slg-fade: calc(var(--slg-current-size) * 1.5);
+    --slg-end: 0px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
     container-type: inline-size;
   }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee:has(.is-focus-only :focus-visible), .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee:has(.is-focus-only :checked) {
+    --slg-end: 40px;
+  }
   .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport {
+    grid-area: 1/1;
+    min-width: 0;
     overflow-x: clip;
     margin-block: calc(var(--slg-current-size) / -4);
     padding-block: calc(var(--slg-current-size) / 4);
-    mask-image: linear-gradient(to right, transparent, #000 var(--slg-fade), #000 calc(100% - var(--slg-fade)), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 min(var(--slg-fade), (100% - var(--slg-end)) / 2), #000 calc(100% - var(--slg-end) - min(var(--slg-fade), (100% - var(--slg-end)) / 2)), transparent calc(100% - var(--slg-end)));
     mask-clip: no-clip;
   }
   .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:has(:focus-visible) {
@@ -243,11 +258,15 @@
     margin: calc(var(--slg-current-size) / -4 - 8px) -8px;
     padding: calc(var(--slg-current-size) / 4 + 8px) 8px;
     scrollbar-width: none;
-    scroll-padding-inline: var(--slg-fade);
-    mask-image: none;
+    scroll-padding-inline: 8px calc(var(--slg-end) + 8px);
+    scroll-snap-type: x mandatory;
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--slg-end)), transparent 0);
   }
   .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:has(:focus-visible) .wp-block-simple-logo-gallery__track {
     animation: none;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:has(:focus-visible) .wp-block-simple-logo-gallery__item:has(:focus-visible) {
+    scroll-snap-align: center;
   }
   .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__track {
     display: flex;

@@ -9,6 +9,7 @@
 	color-scheme: dark;
 }
 :root {
+	--foot-name-height: 22rem;
 	--header-lip: none;
 	--font-text: "Bricolage Grotesque", system-ui, sans-serif;
 	--font-ui: var(--font-text);
