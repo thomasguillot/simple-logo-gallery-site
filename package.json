@@ -1,0 +1,28 @@
+{
+	"name": "simple-logo-gallery-site",
+	"private": true,
+	"type": "module",
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": ">=22.23"
+	},
+	"scripts": {
+		"draft": "site draft",
+		"build": "site build",
+		"serve": "site serve",
+		"audit": "site audit",
+		"types": "site types",
+		"ready": "site ready",
+		"live": "site live",
+		"update": "site update",
+		"family": "site family",
+		"sources": "site sources",
+		"generate": "node scripts/generate.mjs",
+		"docs": "site docs",
+		"pictures": "node scripts/pictures.mjs",
+		"social": "site social"
+	},
+	"dependencies": {
+		"documentation-site": "github:thomasguillot/documentation-site#1.0.0"
+	}
+}

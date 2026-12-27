@@ -1,0 +1,4 @@
+{
+	"extends": "documentation-site/tsconfig.json",
+	"include": [ ".astro/types.d.ts", "node_modules/documentation-site/src/virtual.d.ts", "src" ]
+}
