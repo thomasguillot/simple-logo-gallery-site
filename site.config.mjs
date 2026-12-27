@@ -3,10 +3,8 @@ import { defineSite } from 'documentation-site/config';
 // The name, the address, the tagline and the port are in family.json, which the other sites have too.
 export default defineSite( {
 	slug: 'simple-logo-gallery',
-	kind: 'plugin',
 	repository: 'https://github.com/thomasguillot/simple-logo-gallery',
 	scheme: 'dark',
-	icon: { color: '#101010', path: 'M5 14h5v4H5zM12 11h8v10h-8zM22 14h5v4h-5z' },
 	social: 'Simple Logo Gallery: A logo row that looks even, below a row of eight logos',
 	readers: 'For the people who add the logos, and for those who build the site.',
 	alone: 'It works in block themes and classic themes, and needs no other plugin.',
