@@ -9,6 +9,10 @@
 	color-scheme: dark;
 }
 :root {
+	--mark-size: 2rem;
+	--mark-room: 0rem;
+	--mark-light: block;
+	--mark-dark: none;
 	--foot-name-height: 22rem;
 	--header-lip: none;
 	--font-text: "Inter Variable", system-ui, sans-serif;

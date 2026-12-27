@@ -1516,6 +1516,14 @@
 				{
 					"heading": "change-the-output-in-php",
 					"content": "The plugin has no hooks of its own. WordPress's `render_block` filters apply, such as `render_block_simple-logo-gallery/logo-gallery`."
+				},
+				{
+					"heading": "show-the-pause-button-on-every-marquee",
+					"content": "To change a setting, change the attribute before the block is printed, with `render_block_data`. Add this to a plugin, or to the `functions.php` of a child theme:"
+				},
+				{
+					"heading": "show-the-pause-button-on-every-marquee",
+					"content": "Every marquee then shows the button to everybody, also one whose author turned **Show pause button** off. The code cannot tell that apart from the setting a new gallery starts with. Nothing saved changes: the editor still shows the setting as it was, and without the code each gallery is as before. Galleries in other layouts have no button."
 				}
 			],
 			"headings": [
@@ -1542,6 +1550,10 @@
 				{
 					"id": "change-the-output-in-php",
 					"content": "Change the output in PHP"
+				},
+				{
+					"id": "show-the-pause-button-on-every-marquee",
+					"content": "Show the pause button on every marquee"
 				}
 			]
 		}
@@ -1758,6 +1770,10 @@
 				{
 					"heading": "change-the-plugin",
 					"content": "Before a larger change, open an issue. It saves you work that may not fit."
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "AGENTS.md has all the rules in one place, for people and for coding agents: which files are written by scripts, what changes together, and how to take a picture."
 				},
 				{
 					"heading": "change-the-plugin",
