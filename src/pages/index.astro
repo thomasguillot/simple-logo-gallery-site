@@ -13,10 +13,12 @@ import LogoRow from '../components/LogoRow.astro';
 
 const { layouts } = product;
 const names: Record< string, string > = { wrap: 'Wrap', row: 'One row', marquee: 'Marquee' };
-const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marquee' ], [ 0, 'scripts on your site' ], [ 1, 'measurement for each logo, in the editor' ] ];
+/** What the plugin did with a logo, in words. */
+const shapeOf = ( { w, h }: ( typeof logos )[ number ] ) => ( w / h > 4 ? 'Long, so it is lower' : w / h < 1.5 ? 'Compact, so it is taller' : 'In between' );
+const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marquee' ], [ 0, 'scripts for your visitors to load' ], [ 1, 'size to set, for the whole row' ] ];
 ---
 
-<Base title="a logo row that looks even, for WordPress" description="A WordPress block that sizes each logo by how heavy it looks, so a row of mismatched logos reads as one even line. No JavaScript on your site.">
+<Base title="a logo row that looks even, for WordPress" description="A WordPress block that sizes each logo by how big it looks, so that logos of every shape make one even row. No JavaScript on your site.">
 	<Lead title="A logo row that looks even">
 		<div slot="stage" class="logo-stage">
 			<LogoRow id="hero-row" style="--slg-size:clamp(22px,4.4vw,61px);--slg-gap:calc(var(--slg-size)*.55);--slg-size-sm:30px;--slg-gap-sm:18px" />
@@ -25,26 +27,25 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 				<label><input type="radio" name="mode" value="balanced" checked autocomplete="off" /><span>With the plugin</span></label>
 			</fieldset>
 		</div>
-		<p class="lead__standfirst">Simple Logo Gallery is a WordPress block. It sizes each logo by how heavy it looks, not by the height of its file.</p>
+		<p class="lead__standfirst">Simple Logo Gallery is a WordPress block. It sizes each logo by how big it looks, not by how high its file is.</p>
 		<Buttons blueprint="blueprint.json" />
 		<Fragment slot="rail"><Figures title="In the plugin" items={ figures } /></Fragment>
 	</Lead>
 
-	<Section title="Each logo is measured once" id="how" more={ { href: '/how-sizing-works/', text: 'How it works' } }>
-		<p class="intro">Its shape, how dense the artwork is, and how much empty space surrounds it. A wide, thin wordmark gets shorter. A compact mark gets bigger. Transparent padding in the file is cropped away. Below, w and h are the width and height of each logo, as multiples of the size of the row.</p>
+	<Section title="Every logo gets its own size" id="how" more={ { href: '/how-sizing-works/', text: 'How it works' } }>
+		<p class="intro">At the same height, a long name looks huge next to a round badge. So the plugin looks at each logo when you add it, and works out how big it seems to the eye. Long, thin logos become lower. Short, compact ones become taller. That way they look about the same size. Transparent space around a logo is cut off.</p>
 		<ul class="logo-sheet" role="list">
 			{ logos.map( ( logo ) => (
 				<li>
 					<div class="wp-block-simple-logo-gallery-logo-gallery is-justified-center"><div class="wp-block-simple-logo-gallery__list"><LogoItem logo={ logo } as="div" /></div></div>
-					<i style={ '--w:' + logo.w }></i>
-					<p><span>{ logo.name[ 0 ].toUpperCase() + logo.name.slice( 1 ) }</span><span>w <b>{ logo.w.toFixed( 2 ) }</b> · h <b>{ logo.h.toFixed( 2 ) }</b></span></p>
+					<p>{ shapeOf( logo ) }</p>
 				</li>
 			) ) }
 		</ul>
 	</Section>
 
 	<Section title="Three layouts" id="layouts" more={ { href: '/layouts/', text: 'Choose a layout' } }>
-		<p class="intro"><span data-interactive>Set a size, a spacing and a layout, then resize the window. </span>The row uses the stylesheet of the plugin, and nothing else.</p>
+		<p class="intro"><span data-interactive>Set a size, a spacing and a layout, then resize the window. </span>The row does here what it does on your site.</p>
 		<div class="logo-bench"><LogoRow id="try-row" copies={ 3 } style="--slg-size:40px;--slg-gap:28px;--slg-marquee-repeat:2" /></div>
 		<form class="logo-controls" id="controls" hidden>
 			<fieldset class="picker" aria-label="Layout">
@@ -58,7 +59,7 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 
 	<HomeEnd>
 		<Fragment slot="facts">
-			<div><h3>No JavaScript</h3><p>The measurements are saved with the post, and WordPress prints plain images and a small stylesheet. Nothing loads late, so nothing jumps.</p></div>
+			<div><h3>Nothing extra to load</h3><p>The sizes are saved with the page. Your visitors get plain images and a small stylesheet, and no scripts, so the logos do not jump while the page loads.</p></div>
 			<div><h3>Rows that look even</h3><p>When the logos do not fit, they wrap onto more rows. Small screens get their own size. <a href="/sizing/">Size and spacing</a></p></div>
 			<div><h3>Each logo is a block</h3><p>Move, replace, link or remove a logo in the editor, the same way you handle images in a Gallery. <a href="/add-logos/">Add and order logos</a></p></div>
 			<div><h3>Measured by Logo Soup</h3><p>The measuring is done by <a href="https://github.com/sanity-labs/logo-soup">Logo Soup</a> from Sanity, used under the MIT license.</p></div>

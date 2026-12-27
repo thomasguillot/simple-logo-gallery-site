@@ -20,6 +20,7 @@ A draft lands in `dist-draft/` and has a page with every component at `/draft/co
 | `look.mjs` | The design: tokens that every component uses |
 | `src/pages/index.astro` | The home page |
 | `images/` | The pictures of the documentation, and the social image |
+| `mark.svg` | The icon of the block, on the background of the site: beside the name in the header, and as the icon of the tab. It is drawn like `src/icon.js` of the plugin |
 | `social.mjs` | What the social image shows |
 | `src/logos/` | The logos on the home page. Every company is made up |
 | `src/components/`, `src/home.css`, `src/home.ts` | The logo rows of the home page |
@@ -106,6 +107,7 @@ A change to a component, the layout or a check belongs in that package, because 
 
 - State no fact about Simple Logo Gallery by hand if `scripts/generate.mjs` can read it.
 - The home page is for visitors who do not know Simple Logo Gallery, and it is about Simple Logo Gallery only. It says that it is free and open source. It does not say who makes it. Keep names out of titles, descriptions, social images and the search.
+- Explain the sizing in words that somebody understands who has never thought about logos. No numbers, ratios or names of values.
 - To change the look, change `look.mjs`. Text has a contrast of WCAG AA. The audit measures it.
 - Every page reads without JavaScript.
 - No tracking, no cookies, no pop-ups. The footer says so.
