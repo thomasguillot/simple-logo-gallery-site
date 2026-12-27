@@ -1,0 +1,302 @@
+/* Written from the plugin. Do not edit. */
+.wp-block-simple-logo-gallery-logo-gallery {
+  --slg-size: 48px;
+  --slg-gap: 16px;
+  --slg-current-size: var(--slg-size);
+  --slg-current-gap: var(--slg-gap);
+  box-sizing: border-box;
+  display: flow-root;
+  contain: layout;
+}
+@media (max-width: 600px) {
+  .wp-block-simple-logo-gallery-logo-gallery {
+    --slg-current-size: var(--slg-size-sm, calc(var(--slg-size) * 0.8));
+    --slg-current-gap: var(--slg-gap-sm, calc(var(--slg-gap) * 0.8));
+  }
+}
+
+.wp-block-simple-logo-gallery__list {
+  display: block;
+  margin: calc(var(--slg-current-gap) / -2);
+  padding: 0;
+  list-style: none;
+  font-size: 0;
+  line-height: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-justified-left .wp-block-simple-logo-gallery__list {
+  text-align: left;
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-justified-right .wp-block-simple-logo-gallery__list {
+  text-align: right;
+}
+
+.wp-block-simple-logo-gallery__item {
+  display: inline-block;
+  box-sizing: border-box;
+  width: calc(var(--slg-current-size) * var(--slg-w, 1));
+  max-width: calc(100% - var(--slg-current-gap));
+  margin: calc(var(--slg-current-gap) / 2);
+  padding: 0;
+  vertical-align: middle;
+}
+.wp-block-simple-logo-gallery__item::before, .wp-block-simple-logo-gallery__item::marker {
+  content: none;
+}
+
+:where(.wp-theme-kadence) .single-content .wp-block-simple-logo-gallery__list {
+  margin: calc(var(--slg-current-gap) / -2);
+  padding-left: 0;
+}
+
+.wp-block-simple-logo-gallery__link {
+  position: relative;
+  z-index: 1;
+  display: flow-root;
+  transform: translateY(calc(var(--slg-dy, 0) * -100%));
+}
+.wp-block-simple-logo-gallery__link:focus-visible {
+  z-index: 2;
+}
+
+.wp-theme-twentytwentyone .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__link:focus-visible:has(.is-cropped) {
+  outline: 2px dotted currentcolor;
+}
+.wp-theme-twentytwentyone .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__link:focus-visible .is-cropped .wp-block-simple-logo-gallery__image {
+  outline: 0;
+}
+
+.wp-block-simple-logo-gallery__logo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--slg-w, 1)/var(--slg-h, 1);
+  transform: translateY(calc(var(--slg-dy, 0) * -100%));
+}
+.wp-block-simple-logo-gallery__logo.is-cropped {
+  overflow: hidden;
+  overflow: clip;
+  overflow-clip-margin: 1.5px;
+}
+.wp-block-simple-logo-gallery__logo.is-cropped .wp-block-simple-logo-gallery__image {
+  outline: 0;
+  box-shadow: none;
+}
+@supports not (overflow-clip-margin: 1px) {
+  .wp-block-simple-logo-gallery__logo.is-cropped {
+    display: grid;
+    grid-template: minmax(0, 1fr)/minmax(0, 1fr);
+    box-sizing: content-box;
+    margin: -1.5px;
+    padding: 1.5px;
+    transform: translateY(calc(var(--slg-dy, 0) * (3px - 100%)));
+  }
+  .wp-block-simple-logo-gallery__logo.is-cropped .wp-block-simple-logo-gallery__image {
+    grid-area: 1/1/2/2;
+  }
+}
+.wp-block-simple-logo-gallery__link .wp-block-simple-logo-gallery__logo {
+  z-index: -1;
+  transform: none;
+  pointer-events: none;
+}
+
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__image {
+  position: absolute;
+  top: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.wp-block-simple-logo-gallery__item.is-unmeasured {
+  width: auto;
+}
+.wp-block-simple-logo-gallery__item.is-unmeasured .wp-block-simple-logo-gallery__logo {
+  width: auto;
+  aspect-ratio: auto;
+  transform: none;
+}
+.wp-block-simple-logo-gallery__item.is-unmeasured .wp-block-simple-logo-gallery__image {
+  position: static;
+  width: auto;
+  max-width: 100%;
+  height: var(--slg-current-size);
+}
+
+.wp-block-simple-logo-gallery-logo-gallery.is-single-row .wp-block-simple-logo-gallery__list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: min(var(--slg-current-gap), 50% / var(--slg-count, 1) + max(0px, var(--slg-current-gap) - 5000%));
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .wp-block-simple-logo-gallery-logo-gallery.is-single-row .wp-block-simple-logo-gallery__list {
+    gap: min(var(--slg-current-gap), 25% / var(--slg-count, 1) + max(0px, var(--slg-current-gap) - 2500%));
+  }
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-single-row.is-justified-left .wp-block-simple-logo-gallery__list {
+  justify-content: flex-start;
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-single-row.is-justified-right .wp-block-simple-logo-gallery__list {
+  justify-content: flex-end;
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-single-row .wp-block-simple-logo-gallery__item {
+  flex: 0 1 auto;
+  min-width: min(8px, 50% / var(--slg-count, 1), var(--slg-current-size) * var(--slg-w, 1));
+  max-width: none;
+  margin: 0;
+}
+.wp-block-simple-logo-gallery-logo-gallery.is-single-row .wp-block-simple-logo-gallery__item.is-unmeasured {
+  flex-shrink: 0;
+}
+.is-layout-flex > .wp-block-simple-logo-gallery-logo-gallery.is-single-row {
+  max-width: 100%;
+}
+.is-layout-flex > .wp-block-simple-logo-gallery-logo-gallery.is-single-row .wp-block-simple-logo-gallery__item {
+  min-width: 0;
+}
+
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__list[aria-hidden=true],
+.wp-block-simple-logo-gallery__pause {
+  display: none;
+}
+
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause {
+  position: relative;
+  place-items: center;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  margin: 12px auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  line-height: 0;
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) {
+  .wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause:hover {
+    background-color: color-mix(in oklab, currentcolor 10%, transparent);
+  }
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause:has(:focus-visible) {
+  outline: 2px solid currentcolor;
+  outline-offset: -2px;
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause svg {
+  display: block;
+  grid-area: 1/1;
+  width: 24px;
+  height: 24px;
+  fill: none;
+  pointer-events: none;
+}
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause input:checked ~ .wp-block-simple-logo-gallery__pause-icon,
+.wp-block-simple-logo-gallery-logo-gallery .wp-block-simple-logo-gallery__pause input:not(:checked) ~ .wp-block-simple-logo-gallery__play-icon {
+  display: none;
+}
+
+.wp-block-simple-logo-gallery-logo-gallery.is-justified-left .wp-block-simple-logo-gallery__pause {
+  margin-left: 0;
+}
+
+.wp-block-simple-logo-gallery-logo-gallery.is-justified-right .wp-block-simple-logo-gallery__pause {
+  margin-right: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .is-layout-flex > .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee {
+    width: 100%;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee {
+    --slg-fade: calc(var(--slg-current-size) * 1.5);
+    container-type: inline-size;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport {
+    overflow-x: clip;
+    margin-block: calc(var(--slg-current-size) / -4);
+    padding-block: calc(var(--slg-current-size) / 4);
+    mask-image: linear-gradient(to right, transparent, #000 var(--slg-fade), #000 calc(100% - var(--slg-fade)), transparent);
+    mask-clip: no-clip;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:has(:focus-visible) {
+    overflow: auto hidden;
+    margin: calc(var(--slg-current-size) / -4 - 8px) -8px;
+    padding: calc(var(--slg-current-size) / 4 + 8px) 8px;
+    scrollbar-width: none;
+    scroll-padding-inline: var(--slg-fade);
+    mask-image: none;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:has(:focus-visible) .wp-block-simple-logo-gallery__track {
+    animation: none;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__track {
+    display: flex;
+    width: max-content;
+    direction: ltr;
+    animation: slg-marquee var(--slg-marquee-duration, 30s) linear infinite;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee.is-marquee-reverse .wp-block-simple-logo-gallery__track {
+    animation-direction: reverse;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee:has(.wp-block-simple-logo-gallery__pause :checked) .wp-block-simple-logo-gallery__track {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__viewport:hover .wp-block-simple-logo-gallery__track {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__list,
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__list[aria-hidden=true] {
+    display: flex;
+    flex: none;
+    flex-wrap: nowrap;
+    gap: var(--slg-current-gap);
+    align-items: center;
+    justify-content: space-around;
+    box-sizing: border-box;
+    min-width: calc(100cqi / var(--slg-marquee-repeat, 1));
+    margin: 0;
+    padding-inline-end: var(--slg-current-gap);
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__item {
+    flex: none;
+    max-width: none;
+    margin: 0;
+  }
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__pause {
+    display: grid;
+  }
+}
+@media print and (prefers-reduced-motion: no-preference) {
+  .wp-block-simple-logo-gallery-logo-gallery.is-layout-marquee .wp-block-simple-logo-gallery__pause {
+    display: none;
+  }
+}
+@keyframes slg-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
