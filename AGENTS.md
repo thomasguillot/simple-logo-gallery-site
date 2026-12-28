@@ -89,7 +89,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
    ```
 
 5. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
-6. Signed out and on a phone, open the home page and a search. Press the download button.
+6. Signed out and on a phone, open the home page and a search. Press "Try it in WordPress": WordPress has to open with the demo content. Press the download button.
 
 When a page of the published site gets another address, add the old one to `moved` in `site.config.mjs`, which redirects it.
 
