@@ -17,6 +17,8 @@ export default defineSite( {
 	sources: {
 		'simple-logo-gallery': { repository: 'https://github.com/thomasguillot/simple-logo-gallery.git', ref: '1.5.1' },
 	},
+	demos: [ { blueprint: 'blueprint.json' } ],
+	demoContent: true,
 	docs: [
 		{
 			title: 'Getting started',
