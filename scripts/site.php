@@ -105,9 +105,25 @@ function slg_site_seed() {
 	// Single-color logos only: Quillby has a white letter in a black disc, which one color turns into a blank disc.
 	$white = slg_site_gallery(
 		$pick( 'Pinewave', 'Kettle', 'Halfmoon', 'Oddfellow', 'Nimbus', 'Tessel', 'Marrow' ),
-		array( 'style' => array( 'color' => array( 'duotone' => array( '#fcfcfc', '#fcfcfc' ) ) ) )
+		array(
+			'align' => 'wide',
+			'style' => array(
+				'color'   => array(
+					'background' => '#111111',
+					'duotone'    => array( '#fcfcfc', '#fcfcfc' ),
+				),
+				'spacing' => array(
+					'padding' => array(
+						'top'    => '3rem',
+						'right'  => '2rem',
+						'bottom' => '3rem',
+						'left'   => '2rem',
+					),
+				),
+			),
+		)
 	);
-	slg_site_page( 'look-dark', $group( '#111111', $white ), $author );
+	slg_site_page( 'look-dark', $white, $author );
 
 	// What the editor pictures insert.
 	update_option( 'slg_site_gallery', slg_site_gallery( $logos ) );

@@ -91,7 +91,7 @@ const around = async ( page, locators, edge = 24, limit = {} ) => {
 };
 
 /** A new post in the editor, with its sidebar closed or open. A crop of the canvas leaves the title out. */
-async function write( { width = 1280, height = 900, sidebar = false, snackbars = false, title = false }, task ) {
+async function write( { width = 1280, height = 900, sidebar = false, title = false }, task ) {
 	await visit( width, height, 2, async ( page ) => {
 		await editor( page, '/wp-admin/post-new.php' );
 		await page.evaluate( ( isOpen ) => {
@@ -104,9 +104,7 @@ async function write( { width = 1280, height = 900, sidebar = false, snackbars =
 			dispatch( 'core/preferences' ).set( 'core', 'fixedToolbar', false );
 			dispatch( 'core/editor' ).editPost( { title: 'Our clients' } );
 		}, sidebar );
-		if ( ! snackbars ) {
-			await page.addStyleTag( { content: '.components-snackbar-list{display:none!important}' } );
-		}
+		await page.addStyleTag( { content: '.components-snackbar-list{display:none!important}' } );
 		await page.waitForTimeout( 800 );
 		const content = await api( page, '/slg-site/v1/content' );
 		const canvas = () => page.frames().find( ( frame ) => frame.name() === 'editor-canvas' ) ?? page.mainFrame();
@@ -310,7 +308,7 @@ await picture( 'sizing-2', ( path ) => write( { sidebar: true, height: 1000 }, a
 	await page.mouse.move( 2, 2 );
 	const clip = await around( page, [ controls.first(), controls.last() ], 16 );
 	const box = await side.boundingBox();
-	await shoot( page, path, { ...clip, x: box.x + 1, width: box.width - 1 } );
+	await shoot( page, path, { ...clip, x: box.x + 1, width: box.width - 1, height: clip.height - 4 } );
 } ) );
 
 await picture( 'how-sizing-works-1', ( path ) => copyFileSync( join( plugin, '.wordpress-org/screenshot-1.png' ), path ) );
@@ -393,7 +391,7 @@ await picture( 'one-color-logos-1', ( path ) => write( { width: 1000, height: 13
 	await shoot( page, path, await around( page, [ toolbar(), menu ], 24 ) );
 } ) );
 await picture( 'one-color-logos-2', ( path ) => look( 'look-dark', 960, async ( page ) => {
-	const clip = await around( page, [ main( page ).locator( '.wp-block-group' ) ], 0 );
+	const clip = await around( page, [ main( page ).locator( '.wp-block-simple-logo-gallery-logo-gallery' ) ], 0 );
 	await shoot( page, path, { ...clip, y: clip.y + 1, height: clip.height - 2 } );
 } ) );
 await close();
