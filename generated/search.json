@@ -199,19 +199,11 @@
 				},
 				{
 					"heading": "add-logos",
-					"content": "Choose **Add logos**. A WordPress window opens, called **Edit gallery**."
+					"content": "Choose **Add**. For files on your computer, choose **Upload** and pick them. For logos that are already on your site, choose **Open Media Library**."
 				},
 				{
 					"heading": "add-logos",
-					"content": "Choose **Add to gallery** on its left."
-				},
-				{
-					"heading": "add-logos",
-					"content": "Pick logos, or upload them under **Upload files**."
-				},
-				{
-					"heading": "add-logos",
-					"content": "Choose the **Add to gallery** button. You return to **Edit gallery**, with the new logos in the list."
+					"content": "In the Media Library, pick logos and choose **Add to gallery**. You see all the logos of the gallery, with the new ones at the end."
 				},
 				{
 					"heading": "add-logos",
@@ -219,11 +211,47 @@
 				},
 				{
 					"heading": "add-logos",
-					"content": "The window can also drag logos into another order and remove them. Captions that you type there do not show."
+					"content": "Before you choose **Update gallery**, you can also drag logos into another order there and remove them. Captions that you type there do not show."
 				},
 				{
 					"heading": "add-logos",
 					"content": "A logo whose file is not in this site's Media Library, such as one in content copied from another site, is not listed in the window. It stays in the gallery, ahead of the listed logos. Move or remove it on the page."
+				},
+				{
+					"heading": "add-logos",
+					"content": "A logo that you upload shows at once. It is pale and has a spinner until its file has arrived. You can save the page after that."
+				},
+				{
+					"heading": "drop-files-on-the-page",
+					"content": "Drag files from your computer onto the gallery. A line shows where they go between two logos. On a logo, the files take its place. One file keeps the link of the logo."
+				},
+				{
+					"heading": "add-one-logo-next-to-another",
+					"content": "Click the logo that the new one should follow."
+				},
+				{
+					"heading": "add-one-logo-next-to-another",
+					"content": "Choose **Add logo**, the plus at the start of its toolbar. An empty logo shows after it."
+				},
+				{
+					"heading": "add-one-logo-next-to-another",
+					"content": "Choose **Upload** and pick a file. Or choose **Media Library**, pick a logo and choose **Select**."
+				},
+				{
+					"heading": "add-one-logo-next-to-another",
+					"content": "An empty logo goes away when you click something else. The plus needs WordPress 7.2. Before that, choose **Add** in the toolbar of the gallery and move the logo."
+				},
+				{
+					"heading": "use-the-list-in-the-sidebar",
+					"content": "Click the gallery and open the settings sidebar. It starts with a list of the logos."
+				},
+				{
+					"heading": "use-the-list-in-the-sidebar",
+					"content": "Click a logo to select it, drag it to another place, or open its **Options** to remove it. The plus below the list adds an empty logo at the end."
+				},
+				{
+					"heading": "use-the-list-in-the-sidebar",
+					"content": "When a logo is selected, the arrow beside its name in the sidebar leads back to the gallery. The settings of the gallery are behind the second tab, **Settings**."
 				},
 				{
 					"heading": "move-one-logo",
@@ -242,6 +270,18 @@
 				{
 					"id": "add-logos",
 					"content": "Add logos"
+				},
+				{
+					"id": "drop-files-on-the-page",
+					"content": "Drop files on the page"
+				},
+				{
+					"id": "add-one-logo-next-to-another",
+					"content": "Add one logo next to another"
+				},
+				{
+					"id": "use-the-list-in-the-sidebar",
+					"content": "Use the list in the sidebar"
 				},
 				{
 					"id": "move-one-logo",
@@ -276,23 +316,43 @@
 				},
 				{
 					"heading": "use-another-file",
-					"content": "The new logo takes the place of the old one and is measured. A link on the logo stays."
+					"content": "The new logo takes the place of the old one and is measured. A link on the logo stays. The alternative text is that of the new image in the Media Library, so check it."
+				},
+				{
+					"heading": "use-another-file",
+					"content": "You can also drag a file from your computer onto the logo."
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "Do this when you edited the image in the Media Library, or swapped the file under the same name."
+					"content": "The size of a logo belongs to the file it was measured on. The way that always works is to choose the file again with **Replace**."
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "Click the gallery, not one logo."
+					"content": "The editor notices these changes by itself:"
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor."
+					"content": "You edited the image in the Media Library."
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "Open **Logos** and choose **Measure logos again**. A message says **Logos measured.**"
+					"content": "You swapped the file under the same name for one of another shape."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "A plugin replaced the file in the Media Library, an hour or more after you last saved the page."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Then you do not need **Replace**:"
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Open the page in the editor."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "Click the gallery. The editor looks at the files, and gives a logo that changed its new size."
 				},
 				{
 					"heading": "after-the-file-changed",
@@ -300,11 +360,15 @@
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "If the editor cannot read a file, the message says that the logo could not be measured, and the logo keeps its size."
+					"content": "You can only save when a size changed. Do the same on each page that shows the logo."
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "A file that was given a different name outside the editor has to be chosen again with **Replace**."
+					"content": "Everything else goes unnoticed, for example a file of the same shape that you put on the server yourself, or an SVG. Choose the file again with **Replace** then. The same goes for a file that was given a different name outside the editor."
+				},
+				{
+					"heading": "after-the-file-changed",
+					"content": "If the editor cannot read a file, the logo keeps its size. So does a logo that you cannot edit, such as one in a synced pattern. Edit the pattern itself."
 				}
 			],
 			"headings": [
@@ -341,7 +405,7 @@
 				},
 				{
 					"heading": "add-a-link",
-					"content": "Type the address, or search for one of your pages, and press Enter. The button becomes **Edit link**."
+					"content": "Type the address, or search for one of your pages, and press Enter. The button in the toolbar then looks pressed."
 				},
 				{
 					"heading": "add-a-link",
@@ -353,19 +417,39 @@
 				},
 				{
 					"heading": "change-or-remove-a-link",
-					"content": "Click the logo and choose **Edit link**."
+					"content": "Click the logo and choose **Link**."
 				},
 				{
 					"heading": "change-or-remove-a-link",
 					"content": "Choose **Edit link** in the box to type another address, or **Remove link**."
 				},
 				{
-					"heading": "open-links-in-a-new-tab",
+					"heading": "open-links-in-new-tab",
+					"content": "For one link:"
+				},
+				{
+					"heading": "open-links-in-new-tab",
+					"content": "Click the logo and choose **Link**."
+				},
+				{
+					"heading": "open-links-in-new-tab",
+					"content": "Choose **Edit link** in the box, open **Advanced** and turn on **Open in new tab**."
+				},
+				{
+					"heading": "open-links-in-new-tab",
+					"content": "Choose **Apply**."
+				},
+				{
+					"heading": "open-links-in-new-tab",
+					"content": "For all links:"
+				},
+				{
+					"heading": "open-links-in-new-tab",
 					"content": "Click the gallery, not one logo. It needs at least one linked logo."
 				},
 				{
-					"heading": "open-links-in-a-new-tab",
-					"content": "In the settings sidebar, turn on **Open links in a new tab**. Every link in this gallery now does so."
+					"heading": "open-links-in-new-tab",
+					"content": "Open the settings sidebar, choose **Settings** and turn on **Open links in new tab**. Every link in this gallery now does so, also those you add later. After that, you can still change one of them."
 				}
 			],
 			"headings": [
@@ -378,8 +462,8 @@
 					"content": "Change or remove a link"
 				},
 				{
-					"id": "open-links-in-a-new-tab",
-					"content": "Open links in a new tab"
+					"id": "open-links-in-new-tab",
+					"content": "Open links in new tab"
 				}
 			]
 		}
@@ -516,37 +600,43 @@
 					"content": "Keywords: accessibility screen reader media library"
 				},
 				{
-					"content": "This page is for site owners and editors. The text of a logo comes from the Media Library, not from the block."
-				},
-				{
-					"content": "In WordPress, go to **Media**, **Library**."
+					"content": "This page is for editors."
 				},
 				{
 					"content": "Click the logo."
 				},
 				{
-					"content": "Fill in **Alternative Text**, usually the name of the organization. It is saved when you leave the field."
+					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor."
 				},
 				{
-					"content": "The site uses the new text at once. You do not need to edit the page again. To check, click the logo in the editor: the sidebar shows its text. For a linked logo with none, see Linked logos."
+					"content": "Fill in **Alternative text**, usually the name of the organization."
 				},
 				{
-					"heading": "logos-from-a-gallery",
-					"content": "A logo that came from a Gallery or Image block can carry the text that was typed there. Visitors get it until the Media Library has a text for that image. If you clear the text in the Media Library, the logo has none."
+					"content": "Save the page."
+				},
+				{
+					"content": "A new logo starts with the text that its image has in the Media Library. After that, the text belongs to this logo in this gallery: a change here does not change the Media Library, and a change there does not change the logo."
+				},
+				{
+					"content": "Leave the field empty when a logo has nothing to say. Screen readers then skip it, unless it has a link."
 				},
 				{
 					"heading": "linked-logos",
-					"content": "A link needs a name. If a linked logo has no alternative text, the block uses the title of the image in the Media Library, or the name of the file. Fill in the alternative text so that people hear the name of the organization."
+					"content": "A link needs a name. If a linked logo has no alternative text, visitors get the title of the image in the Media Library, or the name of the file. Fill in the alternative text so that people hear the name of the organization."
+				},
+				{
+					"heading": "logos-added-before-version-160",
+					"content": "They follow the Media Library: change the text there, and it changes on your site. The field shows that text. When you change it in the sidebar, the logo has a text of its own, like a new one."
 				}
 			],
 			"headings": [
 				{
-					"id": "logos-from-a-gallery",
-					"content": "Logos from a Gallery"
-				},
-				{
 					"id": "linked-logos",
 					"content": "Linked logos"
+				},
+				{
+					"id": "logos-added-before-version-160",
+					"content": "Logos added before version 1.6.0"
 				}
 			]
 		}
@@ -573,6 +663,10 @@
 				},
 				{
 					"heading": "what-the-block-does",
+					"content": "A linked logo without alternative text is named after its image."
+				},
+				{
+					"heading": "what-the-block-does",
 					"content": "A marquee repeats the logos to make its loop. The copies are hidden from screen readers and from the Tab key."
 				},
 				{
@@ -581,15 +675,19 @@
 				},
 				{
 					"heading": "what-the-block-does",
-					"content": "Visitors who ask for less motion get rows that stand still."
+					"content": "Visitors who ask for less motion get rows that stand still. So do authors in the editor."
+				},
+				{
+					"heading": "what-the-block-does",
+					"content": "In the editor, the logos of a marquee stand still in rows while the gallery or one of its logos is selected. The keyboard selects them as in any other layout."
 				},
 				{
 					"heading": "what-is-up-to-you",
-					"content": "A text for every logo that means something."
+					"content": "A text for every logo that means something. You write it in the settings of the logo."
 				},
 				{
 					"heading": "what-is-up-to-you",
-					"content": "Enough contrast between the logos and the background."
+					"content": "Enough contrast between the logos and the background, also when you pick a background color for the gallery."
 				},
 				{
 					"heading": "what-is-up-to-you",
@@ -634,11 +732,7 @@
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
-					"content": "The order, links and alternative text stay. Captions do not come along. Wide and full width stay. If every link opened in a new tab, they still do."
-				},
-				{
-					"heading": "from-a-gallery-or-from-image-blocks",
-					"content": "Where the Media Library has another text for an image, visitors get that one."
+					"content": "The order, links and alternative text stay. Captions do not come along. Wide and full width stay, and so do a background color and a duotone, also one of a single image. A link that opened in a new tab still does."
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
@@ -650,7 +744,7 @@
 				},
 				{
 					"heading": "turn-logos-back-into-a-gallery",
-					"content": "Choose **Gallery**. Order, links, alternative text and wide or full width stay. Sizes, spacing and layout do not."
+					"content": "Choose **Gallery**. Order, links, alternative text, a background color, duotones and wide or full width stay. Sizes, spacing and layout do not."
 				}
 			],
 			"headings": [
@@ -727,7 +821,7 @@
 				},
 				{
 					"heading": "change-a-pattern-that-is-not-synced",
-					"content": "Each page has its own copy, and the editor keeps the design in place. You can replace, link and move logos, and use **Add logos**. For **Layout**, **Size** and the other settings, choose **Edit pattern** in the sidebar."
+					"content": "Each page has its own copy, and the editor keeps the design in place. You can replace, link and move logos, and use **Add**. For **Layout**, **Size** and the other settings, choose **Edit pattern** in the sidebar."
 				}
 			],
 			"headings": [
@@ -784,7 +878,7 @@
 				},
 				{
 					"heading": "the-marquee-does-not-move",
-					"content": "It never moves in the editor. Look at the page itself."
+					"content": "In the editor, it stands still while the gallery or one of its logos is selected. Click another block."
 				},
 				{
 					"heading": "the-marquee-does-not-move",
@@ -804,11 +898,11 @@
 				},
 				{
 					"heading": "a-logo-keeps-its-empty-margins",
-					"content": "It can also happen when your images come from another address, such as a content delivery network, that does not let the editor read them. The block then sizes the logo by the shape of the whole file. Ask your host to allow cross-origin requests (CORS) for images, then choose **Measure logos again**."
+					"content": "It can also happen when your images come from another address, such as a content delivery network, that does not let the editor read them. The block then sizes the logo by the shape of the whole file. Ask your host to allow cross-origin requests (CORS) for images. Then click the gallery and save the page."
 				},
 				{
 					"heading": "the-text-for-a-logo-is-wrong",
-					"content": "Change it in the Media Library."
+					"content": "Click the logo and change its alternative text in the settings sidebar."
 				},
 				{
 					"heading": "the-galleries-are-gone-from-the-site",
@@ -885,7 +979,7 @@
 				},
 				{
 					"heading": "pick-a-layout",
-					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor."
+					"content": "Open the settings sidebar, with the **Settings** button at the top of the editor, and choose the tab **Settings**."
 				},
 				{
 					"heading": "pick-a-layout",
@@ -981,11 +1075,11 @@
 				},
 				{
 					"heading": "turn-it-on",
-					"content": "Click the gallery and open the settings sidebar."
+					"content": "Click the gallery, open the settings sidebar and choose **Settings**."
 				},
 				{
 					"heading": "turn-it-on",
-					"content": "Under **Layout**, choose **Marquee**. In the editor the logos stay still, so that you can click them."
+					"content": "Under **Layout**, choose **Marquee**."
 				},
 				{
 					"heading": "turn-it-on",
@@ -997,15 +1091,35 @@
 				},
 				{
 					"heading": "turn-it-on",
-					"content": "Save, and open the page. The logos scroll, and fade out at both ends."
+					"content": "Click another block. The logos scroll as on your site, and fade out at both ends."
 				},
 				{
 					"heading": "turn-it-on",
-					"content": "A few logos repeat to fill the loop. In a very wide gallery with only a few logos, the space between them can be larger than **Spacing**."
+					"content": "Save the page."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "Click a scrolling logo to select it. While the gallery or one of its logos is selected, you see all logos in rows, so that you can move, replace and link them. Click another block, and they scroll again. The marquee also opens into rows when you drag a logo or a file over it."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "In the editor, the pause button shows only while the logos scroll, and does nothing. In rows there is no fade either. Small previews of patterns and pages show the marquee standing still."
+				},
+				{
+					"heading": "turn-it-on",
+					"content": "A few logos repeat to fill the loop. In a very wide gallery with only a few logos, the space between them can be larger than **Block spacing**."
 				},
 				{
 					"heading": "the-pause-button",
 					"content": "A small button at the end of the row stops the logos and starts them again, by touch, mouse or keyboard. On right-to-left sites it is at the left."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "The row is a little shorter then, so that no logo runs behind the button. In a gallery with **Full width**, the button keeps the distance to the edge of the screen that your theme keeps, or at least 16 pixels. **Padding** that you set under **Styles** takes the place of that distance."
+				},
+				{
+					"heading": "the-pause-button",
+					"content": "It has the color of your text. When you pick a background color on the gallery itself, the button is black or white, whichever is easier to see. It keeps the color of the text when that background is more than half transparent, when the color comes from the Styles of your site, and in old browsers. Check then that it can be seen."
 				},
 				{
 					"heading": "the-pause-button",
@@ -1041,7 +1155,7 @@
 				},
 				{
 					"heading": "visitors-who-ask-for-less-motion",
-					"content": "Some people set their device to reduce motion. They see the logos in wrapping rows, standing still, with no button. Feed readers get wrapping rows too."
+					"content": "Some people set their device to reduce motion. They see the logos in wrapping rows, standing still, with no button. If your own device is set that way, the logos stand still in rows in the editor too. Feed readers get wrapping rows too."
 				}
 			],
 			"headings": [
@@ -1074,7 +1188,7 @@
 				},
 				{
 					"heading": "change-the-size",
-					"content": "Click the gallery and open the settings sidebar."
+					"content": "Click the gallery, open the settings sidebar and choose **Settings**."
 				},
 				{
 					"heading": "change-the-size",
@@ -1082,7 +1196,11 @@
 				},
 				{
 					"heading": "change-the-spacing",
-					"content": "Move **Spacing**, from 0 to 128 pixels. It starts at 32."
+					"content": "Click the gallery, open the settings sidebar and choose **Styles**."
+				},
+				{
+					"heading": "change-the-spacing",
+					"content": "Under **Dimensions**, move **Block spacing**, from 0 to 128 pixels. It starts at 32."
 				},
 				{
 					"heading": "change-the-spacing",
@@ -1094,7 +1212,7 @@
 				},
 				{
 					"heading": "on-small-screens",
-					"content": "On screens up to 600px wide, **Size** and **Spacing** drop to 80%."
+					"content": "On screens up to 600px wide, **Size** and **Block spacing** drop to 80%."
 				},
 				{
 					"heading": "on-small-screens",
@@ -1102,7 +1220,7 @@
 				},
 				{
 					"heading": "on-small-screens",
-					"content": "Set **Size on small screens**. The spacing follows that size, and never grows past **Spacing**."
+					"content": "Set **Size on small screens**. The spacing follows that size, and never grows past **Block spacing**."
 				},
 				{
 					"heading": "on-small-screens",
@@ -1184,7 +1302,7 @@
 				},
 				{
 					"heading": "why-does-a-logo-look-too-big-or-too-small",
-					"content": "| What you see                         | Likely reason                        | What to do       |\n| ------------------------------------ | ------------------------------------ | ---------------- |\n| It was right before the file changed | The old measurements are still there | Measure it again |",
+					"content": "| What you see                         | Likely reason                   | What to do                                               |\n| ------------------------------------ | ------------------------------- | -------------------------------------------------------- |\n| It was right before the file changed | The page still has the old size | Click the gallery and save the page, or replace the logo |",
 					"table": "table-0"
 				},
 				{
@@ -1245,20 +1363,56 @@
 					"content": "This works for single-color logos with a transparent background. A logo with a solid background turns into a white box. White details inside a dark shape, such as a letter on a round badge, take the same color as the shape and disappear. Your theme decides which colors are on offer, and whether **Shadows** and **Highlights** are there at all."
 				},
 				{
-					"heading": "the-dark-section-itself",
-					"content": "The gallery has no background color of its own."
+					"heading": "one-logo-in-other-colors",
+					"content": "A logo can have a duotone of its own, for example when it looks too light next to the others."
+				},
+				{
+					"heading": "one-logo-in-other-colors",
+					"content": "Click the logo."
+				},
+				{
+					"heading": "one-logo-in-other-colors",
+					"content": "Choose **Apply duotone filter** in its toolbar and pick the colors. They take the place of the ones of the gallery."
+				},
+				{
+					"heading": "one-logo-in-other-colors",
+					"content": "To show the logo in its own colors while the others are repainted, choose **Unset**."
+				},
+				{
+					"heading": "one-logo-in-other-colors",
+					"content": "The same choice is in the sidebar, under **Styles**."
 				},
 				{
 					"heading": "the-dark-section-itself",
-					"content": "Click the gallery, open **Options** and choose **Group**."
+					"content": "Give the gallery a background color:"
 				},
 				{
 					"heading": "the-dark-section-itself",
-					"content": "With the Group selected, choose **Color** under **Background** in the sidebar and pick a dark color. In WordPress 7.0, it is **Background** under **Color**."
+					"content": "Click the gallery, open the settings sidebar and choose **Styles**."
 				},
 				{
 					"heading": "the-dark-section-itself",
-					"content": "To go back, choose **Apply duotone filter**, then **Clear**."
+					"content": "Choose **Color** under **Background** and pick a dark color. In WordPress 7.0, it is **Background** under **Color**."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "The gallery gets some room around the logos. To change it, set **Padding** under **Dimensions**."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "The logos keep their own colors, so use the steps above to make them white. The pause button of a marquee turns black or white, whichever is easier to see."
+				},
+				{
+					"heading": "the-dark-section-itself",
+					"content": "To put a heading or other blocks on the same dark color, open **Options**, choose **Group**, and give the Group the background color instead."
+				},
+				{
+					"heading": "go-back",
+					"content": "For the logos, choose **Apply duotone filter**, then **Clear**. A logo with a duotone of its own then has the one of the gallery again."
+				},
+				{
+					"heading": "go-back",
+					"content": "For the background, open the three dots beside **Background** and choose **Reset all**. In WordPress 7.0, they are beside **Color**."
 				}
 			],
 			"headings": [
@@ -1271,8 +1425,16 @@
 					"content": "White logos on a dark section"
 				},
 				{
+					"id": "one-logo-in-other-colors",
+					"content": "One logo in other colors"
+				},
+				{
 					"id": "the-dark-section-itself",
 					"content": "The dark section itself"
+				},
+				{
+					"id": "go-back",
+					"content": "Go back"
 				}
 			]
 		}
@@ -1300,6 +1462,10 @@
 				{
 					"heading": "markup",
 					"content": "A marquee wraps the list in `__viewport` and `__track`, adds copies of the list with `aria-hidden=\"true\"`, and ends with the pause button: a `label` that holds a checkbox and two icons. It is always printed, also when only the keyboard shows it."
+				},
+				{
+					"heading": "markup",
+					"content": "In the editor, a marquee has `is-layout-marquee` and the copies only while it scrolls. While the gallery or one of its logos is selected, and for authors who ask for less motion, it looks like a wrapping one."
 				},
 				{
 					"heading": "classes",
@@ -1357,6 +1523,16 @@
 				},
 				{
 					"heading": "classes",
+					"content": "| State class                                | Meaning                                                                               |\n| ------------------------------------------ | ------------------------------------------------------------------------------------- |\n| `has-background`, `has-…-background-color` | On the gallery, from WordPress: it has a background color, and which one of the theme |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
+					"content": "| State class    | Meaning                                                                                                                                                          |\n| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `wp-duotone-…` | On the gallery and on `__item`, from WordPress: it has a duotone. The rule of a logo has four classes and that of the gallery three, so the one of the logo wins |",
+					"table": "table-1"
+				},
+				{
+					"heading": "classes",
 					"content": "| State class  | Meaning                                                                                                                                                  |\n| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `is-cropped` | On `__logo`: transparent space is cut away, except for 1.5px on each side. Browsers round the edge of a crop to whole pixels and would cut into the logo |",
 					"table": "table-1"
 				},
@@ -1371,7 +1547,7 @@
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property                  | Set on          | What it is               |\n| ------------------------- | --------------- | ------------------------ |\n| `--slg-size`, `--slg-gap` | Gallery, inline | **Size** and **Spacing** |",
+					"content": "| Property                  | Set on          | What it is                     |\n| ------------------------- | --------------- | ------------------------------ |\n| `--slg-size`, `--slg-gap` | Gallery, inline | **Size** and **Block spacing** |",
 					"table": "table-2"
 				},
 				{
@@ -1391,12 +1567,22 @@
 				},
 				{
 					"heading": "custom-properties",
+					"content": "| Property           | Set on          | What it is                                                                                                       |\n| ------------------ | --------------- | ---------------------------------------------------------------------------------------------------------------- |\n| `--slg-background` | Gallery, inline | Its background color, for the pause button. Absent without one, and when the color is more than half transparent |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
 					"content": "| Property             | Set on       | What it is                                 |\n| -------------------- | ------------ | ------------------------------------------ |\n| `--slg-w`, `--slg-h` | Logo, inline | Width and height, as multiples of the size |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
 					"content": "| Property   | Set on       | What it is                        |\n| ---------- | ------------ | --------------------------------- |\n| `--slg-dy` | Logo, inline | Move up, as a share of the height |",
+					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "| Property     | Set on                                         | What it is                                                                                                                             |\n| ------------ | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |\n| `--slg-edge` | Full-width marquee with a visible pause button | What the theme keeps to the edge of the screen: the larger of `--wp--style--root--padding-left` and `--wp--style--root--padding-right` |",
 					"table": "table-2"
 				},
 				{
@@ -1408,6 +1594,22 @@
 					"heading": "custom-properties",
 					"content": "| Property                                         | Set on          | What it is                                    |\n| ------------------------------------------------ | --------------- | --------------------------------------------- |\n| `--slg-marquee-duration`, `--slg-marquee-repeat` | Marquee, inline | Seconds for one loop, and copies in each half |",
 					"table": "table-2"
+				},
+				{
+					"heading": "custom-properties",
+					"content": "With a background color, the gallery has the padding of WordPress's Group block: `1.25em 2.375em`, or `--wp--style--block-background-padding` where that is set. The rule has no specificity, so the padding of the block and of the theme win."
+				},
+				{
+					"heading": "custom-properties",
+					"content": "A full-width marquee with a visible pause button has padding at its end: `--slg-edge`, the safe area of the screen or 16px, whichever is the largest. This rule has no specificity either, so padding of the block, of the theme or for a background color replaces it. In other widths, the button ends where the content ends. Between the logos and the button there are 16px."
+				},
+				{
+					"heading": "custom-properties",
+					"content": "The pause button has the color of the text. With `--slg-background` it is black or white instead, in browsers with `contrast-color()` or relative colors. Its hover and its focus ring follow."
+				},
+				{
+					"heading": "custom-properties",
+					"content": "A background for all galleries, from `theme.json` or the Styles of the site, prints no class and no `--slg-background`. Set the padding there too, and the color of the pause button with your CSS."
 				},
 				{
 					"heading": "custom-properties",
@@ -1514,6 +1716,10 @@
 					"content": "Add this to your CSS:"
 				},
 				{
+					"heading": "remove-the-fade-of-a-marquee",
+					"content": "The background color of a gallery is not part of the fade: the logos fade out, and the color runs from edge to edge."
+				},
+				{
 					"heading": "change-the-output-in-php",
 					"content": "The plugin has no hooks of its own. WordPress's `render_block` filters apply, such as `render_block_simple-logo-gallery/logo-gallery`."
 				},
@@ -1548,6 +1754,10 @@
 					"content": "Remove the fade of a marquee"
 				},
 				{
+					"id": "change-the-color-of-the-pause-button",
+					"content": "Change the color of the pause button"
+				},
+				{
 					"id": "change-the-output-in-php",
 					"content": "Change the output in PHP"
 				},
@@ -1576,7 +1786,7 @@
 				},
 				{
 					"heading": "in-the-post",
-					"content": "Only these comments are saved, so nothing shows without the plugin. The plugin adds no options, tables or post meta."
+					"content": "Only these comments are saved, so nothing shows without the plugin. The plugin adds no options, tables or post meta. It adds one read-only field to images in the REST API, for the editor: `simple_logo_gallery_has_alt` says whether the image has or had an alternative text."
 				},
 				{
 					"heading": "gallery-attributes",
@@ -1620,7 +1830,17 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute    | Value              |\n| ------------ | ------------------ |\n| `linkTarget` | `_blank`, or empty |",
+					"content": "| Attribute    | Value                                                            |\n| ------------ | ---------------------------------------------------------------- |\n| `linkTarget` | `_blank`, or empty. For all links whose logo has none of its own |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute         | Value                                                                  |\n| ----------------- | ---------------------------------------------------------------------- |\n| `backgroundColor` | Slug of a background color of the theme. WordPress adds this attribute |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute | Value                                                                                                              |\n| --------- | ------------------------------------------------------------------------------------------------------------------ |\n| `style`   | WordPress's own settings, such as a custom background color in `color.background` and a duotone in `color.duotone` |",
 					"table": "table-0"
 				},
 				{
@@ -1634,17 +1854,32 @@
 				},
 				{
 					"heading": "logo-attributes",
-					"content": "| Attribute   | Value                                            |\n| ----------- | ------------------------------------------------ |\n| `id`, `url` | The image. A logo without a `url` is not printed |",
+					"content": "| Attribute   | Value                                                                                    |\n| ----------- | ---------------------------------------------------------------------------------------- |\n| `id`, `url` | The image. A logo without a `url` is not printed. The editor shows buttons to choose one |",
 					"table": "table-1"
 				},
 				{
 					"heading": "logo-attributes",
-					"content": "| Attribute | Value                                                                  |\n| --------- | ---------------------------------------------------------------------- |\n| `alt`     | Used when the image never had an alternative text in the Media Library |",
+					"content": "| Attribute | Value                                                                                                                                          |\n| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |\n| `blob`    | Only in the editor, never saved: the temporary address of a file while it uploads. A logo with neither `id`, `url` nor `metadata` is not saved |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                                         |\n| --------- | --------------------------------------------- |\n| `alt`     | The alternative text. Absent when it is empty |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute   | Value                                                                                          |\n| ----------- | ---------------------------------------------------------------------------------------------- |\n| `hasOwnAlt` | `true` when `alt` belongs to the logo, also when it is empty. Without it, see Alternative text |",
 					"table": "table-1"
 				},
 				{
 					"heading": "logo-attributes",
 					"content": "| Attribute | Value    |\n| --------- | -------- |\n| `href`    | The link |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute    | Value                                                                                |\n| ------------ | ------------------------------------------------------------------------------------ |\n| `linkTarget` | `_blank` or `_self`, only when the link differs from the `linkTarget` of the gallery |",
 					"table": "table-1"
 				},
 				{
@@ -1663,16 +1898,61 @@
 					"table": "table-1"
 				},
 				{
+					"heading": "logo-attributes",
+					"content": "| Attribute | Value                                                                                                                            |\n| --------- | -------------------------------------------------------------------------------------------------------------------------------- |\n| `style`   | WordPress's own settings: a duotone in `color.duotone`. It replaces the one of the gallery. `unset` shows the colors of the file |",
+					"table": "table-1"
+				},
+				{
 					"heading": "measuring",
-					"content": "The editor measures a logo with logo-soup when it has no size, and again on **Measure logos again**. An image with a solid background gets no `crop` and no `dy`. If the browser may not read the pixels of an image, only its width and height are used. **Measure logos again** measures the file that the Media Library has now. While the address of a file stays the same, a size that was measured from its pixels is not replaced by one from its width and height."
+					"content": "The editor measures a logo with logo-soup when it has no size. An image with a solid background gets no `crop` and no `dy`. If the browser may not read the pixels of an image, only its width and height are used."
+				},
+				{
+					"heading": "measuring",
+					"content": "When a gallery or one of its logos is selected, the editor asks for the files that the Media Library has now, in the background. It does so the first time, and again after a media window was closed or the browser window was left. It downloads a file only when it has changed. Opening a post changes nothing."
+				},
+				{
+					"heading": "measuring",
+					"content": "It measures a logo again, and replaces the saved numbers, only with proof that its file changed. Another result is no proof: browsers scale large images down in different ways, and one of them can lose thin lines. Any of these is proof:"
+				},
+				{
+					"heading": "measuring",
+					"content": "The name of the file has a mark that WordPress adds when somebody edits an image, such as `-e1700000000000`, and the saved `url` does not have it."
+				},
+				{
+					"heading": "measuring",
+					"content": "The proportions of the file do not fit `w`, `h` and `crop`, by more than 2% and what rounding explains. This does not count for an SVG, or for a file with another name."
+				},
+				{
+					"heading": "measuring",
+					"content": "The file is on the same server and was changed at least an hour after the post was saved, and within two minutes of its item in the Media Library. Plugins that replace a file write both. The time of the file alone is no proof, because copying a site or restoring a backup makes every file new. This only counts for a gallery in the post itself."
+				},
+				{
+					"heading": "measuring",
+					"content": "A change without proof goes unnoticed. The change is not an undo step, and it is saved with the post. A file whose pixels cannot be read changes nothing. The same goes for a logo that is locked against editing. Sizes that code writes by hand are replaced too when they do not fit the proportions of the file."
 				},
 				{
 					"heading": "measuring",
 					"content": "Galleries saved by version 1 have no measurements. They are sized from the dimensions of the attachment until the post is saved in the editor."
 				},
 				{
+					"heading": "alternative-text",
+					"content": "A logo that is added, replaced or made from an Image block is saved with `hasOwnAlt`, and so is one whose text is changed in the sidebar. Its `alt` is what visitors get."
+				},
+				{
+					"heading": "alternative-text",
+					"content": "A logo saved before 1.6.0 has no `hasOwnAlt`. The text of its image in the Media Library wins over its `alt`, also when it was cleared there. The `alt` counts when the image never had a text, or when there is no matching image. Opening or saving the post does not add `hasOwnAlt`. The logos in the attribute `logos` of version 1 work the same way."
+				},
+				{
+					"heading": "alternative-text",
+					"content": "Without a text, a linked logo is named after the title of the image, its file or the host of the link."
+				},
+				{
+					"heading": "alternative-text",
+					"content": "Code that writes logos sets both: `\"alt\":\"Quillby\",\"hasOwnAlt\":true`. Versions before 1.6.0 ignore `hasOwnAlt`, follow the Media Library, and drop it when the post is saved in the editor."
+				},
+				{
 					"heading": "finding-the-image",
-					"content": "PHP prefers the attachment to the saved values, so a change in the Media Library shows without a new save. The attachment is used only when it matches the saved `url`: the same address, or the same file name once the folder, format, size (`-300x75`), `-scaled`, `-rotated` and edit marks are left out. Anything else, such as an ID that belongs to an unrelated image after content was copied from another site, falls back to the saved `url` and `alt`."
+					"content": "PHP prefers the file of the attachment to the saved `url`, so a new file in the Media Library shows without a new save. The attachment is used only when it matches the saved `url`: the same address, or the same file name once the folder, format, size (`-300x75`), `-scaled`, `-rotated` and edit marks are left out. Anything else, such as an ID that belongs to an unrelated image after content was copied from another site, falls back to the saved `url` and `alt`."
 				},
 				{
 					"heading": "compatibility",
@@ -1719,6 +1999,10 @@
 				{
 					"id": "measuring",
 					"content": "Measuring"
+				},
+				{
+					"id": "alternative-text",
+					"content": "Alternative text"
 				},
 				{
 					"id": "finding-the-image",

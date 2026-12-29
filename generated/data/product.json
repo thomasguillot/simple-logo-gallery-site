@@ -1,10 +1,38 @@
 {
 	"name": "Simple Logo Gallery",
-	"version": "1.5.1",
+	"version": "1.6.0",
 	"requires": "7.0",
 	"tested": "7.2",
 	"php": "8.3",
 	"changelog": [
+		{
+			"version": "1.6.0",
+			"changes": [
+				"Scroll a marquee in the editor too. While you edit the logos, they stand still in rows, without the fade and the pause button",
+				"Give the gallery a background color. The pause button turns black or white, whichever is easier to see",
+				"Give the pause button of a marquee more room. In a full-width gallery it keeps away from the edge of the screen, and the row of logos is a little shorter",
+				"Give a logo a duotone of its own, in place of the one of the gallery",
+				"Edit the alternative text of a logo in the sidebar. New logos start with the text from the Media Library. Logos you already have follow the Media Library until you change their text",
+				"Upload logos from the Add menu in the toolbar, or pick them in the Media Library, which now opens on \"Add to gallery\"",
+				"Select the first new logo after you add some, and bring it into view in a marquee",
+				"See logos at once while they upload",
+				"Open the link of a single logo in a new tab",
+				"Add a logo after the selected one with the plus in its toolbar. It needs WordPress 7.2",
+				"List all logos in the sidebar of the gallery. The arrow in the sidebar of a logo leads back to the gallery",
+				"Choose the layout from a list",
+				"See real-looking logos when you point at the block in the inserter",
+				"Move the spacing to Styles, under Dimensions, and call it \"Block spacing\"",
+				"Use the same link icon as on an image",
+				"Hide Link and Replace while several logos are selected. Before, Replace put one logo in place of all of them",
+				"Drop files from your computer between two logos to add them, or on a logo to replace it",
+				"Keep a dragged logo where you drop it. Before, it jumped to the front of the gallery",
+				"Replace only the logo you chose, also when you select others while the file uploads",
+				"Hide Add in a gallery whose layout is locked",
+				"Show logos in a synced pattern in the editor as large as on the page",
+				"Correct the size of a logo when its file has clearly changed: select the gallery and save the page. Use Replace when a change is not noticed. \"Measure logos again\" and the panel \"Logos\" are gone",
+				"Lay out the gallery from right to left on sites in such a language, also in the editor. On some sites, galleries aligned left or right change sides, and a marquee no longer has an empty stretch"
+			]
+		},
 		{
 			"version": "1.5.1",
 			"changes": [
