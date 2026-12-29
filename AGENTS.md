@@ -63,12 +63,12 @@ Then look at the site at 390 and 1440 pixels.
 
 ## Publish it
 
-The owner decides when. The address has an older site of one page, which this one replaces.
+The owner decides when. This site is published at its address, and publishing replaces what is there.
 
 Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in to the account of the owner.
 
 1. Run `npm run build`, then `npm run ready`. Both have to say 0 problems. `ready` requests every address outside the site, and refuses a build that failed or is older than the source.
-2. The first time, before this site replaces the old one, turn off everything that Spacefast adds to the pages. The footer says that the site does not track, and Stats sets cookies. Call `updateSpace` of the Spacefast API, or the tool of that name in its MCP server, with the id of the Space:
+2. The first time, turn off everything that Spacefast adds to the pages. The footer says that the site does not track, and Stats sets cookies. Call `updateSpace` of the Spacefast API, or the tool of that name in its MCP server, with the id of the Space:
 
    ```json
    { "spaceId": "…", "body": { "config": { "spaceBar": "off", "superpowers": { "enabled": false, "disable_all_injection": true } } } }
@@ -115,3 +115,4 @@ A change to a component, the layout or a check belongs in that package, because 
 - The plugin has no theme, so the values of the design are in `look.mjs` itself.
 - Every company and logo is made up. Never name or show a real one.
 - The site has no About page, because it has no approved words for one.
+- The demo is not on the site. "Try it in WordPress Playground" opens it, from `blueprint.json` on the main branch of the plugin, so it needs no work after a release. `demos` in `site.config.mjs` names it.
