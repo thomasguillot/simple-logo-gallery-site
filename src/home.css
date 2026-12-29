@@ -1,7 +1,7 @@
 .wp-block-simple-logo-gallery__image { filter: invert(1); }
 .is-same-height .wp-block-simple-logo-gallery__logo { overflow: visible; }
 .is-same-height .wp-block-simple-logo-gallery__image { height: var(--slg-current-size) !important; left: auto !important; max-width: none; top: auto !important; width: auto !important; }
-.logo-stage { align-content: center; display: grid; gap: clamp(2rem, 6vw, 4rem); justify-items: center; min-height: clamp(16rem, 40vw, 30rem); }
+.logo-stage { align-content: center; border: var(--card-line); border-radius: var(--radius-card); display: grid; gap: clamp(2rem, 6vw, 4rem); justify-items: center; min-height: clamp(16rem, 30vw, 24rem); padding: 2.5rem clamp(1rem, 3vw, 2rem); }
 #hero-row { align-content: center; display: grid; }
 .logo-stage > *, .logo-bench > * { min-width: 0; }
 .logo-stage > div, .logo-bench > div { width: 100%; }

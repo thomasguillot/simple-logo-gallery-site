@@ -41,7 +41,7 @@
 	--display-tracking: -0.04em;
 	--display-leading: 0.98;
 	--display-case: none;
-	--hero-size: clamp(2.5rem, 7.2vw, 6rem);
+	--hero-size: clamp(2.5rem, 5vw, 4.25rem);
 	--title-size: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
 	--section-size: clamp(1.625rem, 3.4vw, 2.75rem);
 	--head-font: var(--font-text);
