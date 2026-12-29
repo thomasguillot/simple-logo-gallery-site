@@ -55,6 +55,7 @@ function slg_site_page( $slug, $content, $author ) {
 }
 
 function slg_site_seed() {
+	update_option( 'blogname', 'Simple Logo Gallery' );
 	$author = get_user_by( 'login', 'nora-vail' )->ID;
 	$demo   = file_get_contents( WP_PLUGIN_DIR . '/simple-logo-gallery/demo/content/pages/layouts.html' );
 	$first  = current( array_filter( parse_blocks( $demo ), fn( $block ) => 'simple-logo-gallery/logo-gallery' === $block['blockName'] ) );

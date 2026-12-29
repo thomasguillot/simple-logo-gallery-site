@@ -63,7 +63,7 @@ async function picture( name, task ) {
 
 /** Shows the address of a made-up site instead of the one of the throwaway site. */
 const disguise = ( page ) => page.evaluate( ( local ) => {
-	const swap = ( text ) => text.replaceAll( local, 'https://commonthread.yourgroovydomain.com' );
+	const swap = ( text ) => text.replaceAll( local, 'https://simple-logo-gallery.yourgroovydomain.com' );
 	const walker = document.createTreeWalker( document.body, NodeFilter.SHOW_TEXT );
 	for ( let node = walker.nextNode(); node; node = walker.nextNode() ) {
 		if ( node.data.includes( local ) ) {
@@ -155,6 +155,13 @@ const over = async ( page, path, dialog, gallery ) => {
 	await page.waitForTimeout( 900 );
 	await shoot( page, path, await around( page, [ dialog, gallery ], 24 ) );
 };
+/** The sidebar of a gallery opens on the list of its logos. */
+const settings = async ( page ) => {
+	const side = page.locator( '.interface-complementary-area' );
+	await side.getByRole( 'tab', { name: 'Settings', exact: true } ).click();
+	await page.waitForTimeout( 600 );
+	return side;
+};
 const GALLERY = 'simple-logo-gallery/logo-gallery';
 const LOGO = 'simple-logo-gallery/logo';
 
@@ -193,14 +200,15 @@ await picture( 'first-gallery-2', ( path ) => write( { width: 1000 }, async ( { 
 	await shoot( page, path, { ...clip, x: clip.x + 4, width: clip.width - 8 } );
 } ) );
 
-await picture( 'add-logos-1', ( path ) => write( { width: 1200, height: 900 }, async ( { page, content, insert, select, toolbar } ) => {
+await picture( 'add-logos-1', ( path ) => write( { width: 1000 }, async ( { page, content, insert, select, gallery, toolbar } ) => {
 	await insert( content.gallery );
 	await select( GALLERY );
-	await toolbar().getByRole( 'button', { name: 'Add logos' } ).click();
-	await page.getByRole( 'button', { name: 'Update gallery' } ).waitFor();
-	await page.waitForTimeout( 3000 );
+	await toolbar().getByRole( 'button', { name: 'Add', exact: true } ).click();
+	const menu = page.locator( '.components-popover__content' ).filter( { hasText: 'Open Media Library' } );
+	await menu.waitFor();
 	await page.mouse.move( 2, 2 );
-	await shoot( page, path, await around( page, [ page.locator( '.media-modal-content' ) ], 0 ) );
+	await page.waitForTimeout( 900 );
+	await shoot( page, path, await around( page, [ toolbar(), gallery(), menu ], 24 ) );
 } ) );
 
 await picture( 'add-logos-2', ( path ) => write( { width: 1000 }, async ( { page, content, insert, select, gallery, toolbar } ) => {
@@ -217,20 +225,6 @@ await picture( 'replace-a-logo-1', ( path ) => write( { width: 1000 }, async ( {
 	await disguise( page );
 	await page.mouse.move( 2, 2 );
 	await page.screenshot( { path, clip: await around( page, [ toolbar(), gallery(), page.locator( '.components-popover__content' ).filter( { hasText: 'Open Media Library' } ) ], 24 ) } );
-} ) );
-
-await picture( 'replace-a-logo-2', ( path ) => write( { width: 1080, height: 720, sidebar: true, snackbars: true, title: true }, async ( { page, content, insert, select } ) => {
-	await insert( content.gallery );
-	await select( GALLERY );
-	await page.locator( '.interface-complementary-area' ).getByRole( 'button', { name: 'Settings', exact: true } ).click();
-	await page.locator( '.interface-complementary-area' ).getByRole( 'button', { name: 'Logos' } ).click();
-	const button = page.getByRole( 'button', { name: 'Measure logos again' } );
-	await button.scrollIntoViewIfNeeded();
-	await page.evaluate( () => window.wp.data.select( 'core/notices' ).getNotices().forEach( ( { id } ) => window.wp.data.dispatch( 'core/notices' ).removeNotice( id ) ) );
-	await button.click();
-	await page.locator( '.components-snackbar', { hasText: 'Logos measured.' } ).waitFor();
-	await page.waitForTimeout( 800 );
-	await shoot( page, path );
 } ) );
 
 await picture( 'link-logos-1', ( path ) => write( { width: 1000 }, async ( { page, content, insert, select, gallery, toolbar } ) => {
@@ -289,11 +283,11 @@ await picture( 'layouts-2', ( path ) => look( 'look-wrap', 390, async ( page ) =
 await picture( 'marquee-1', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
 	await insert( content.gallery, { layout: 'marquee', marqueePauseButton: false } );
 	await select( GALLERY );
-	const panel = page.locator( '.interface-complementary-area .components-panel__body' ).filter( { has: page.getByRole( 'button', { name: 'Settings', exact: true } ) } );
-	await panel.scrollIntoViewIfNeeded();
+	const side = await settings( page );
 	await page.mouse.move( 2, 2 );
-	const clip = await around( page, [ panel ], 0 );
-	await shoot( page, path, { ...clip, y: clip.y + 2, height: clip.height - 2 } );
+	const clip = await around( page, [ side.locator( '.components-select-control' ), side.locator( '.components-toggle-control' ).filter( { hasText: 'Show pause button' } ) ], 16 );
+	const box = await side.boundingBox();
+	await shoot( page, path, { ...clip, x: box.x + 1, width: box.width - 1 } );
 } ) );
 
 await picture( 'marquee-2', ( path ) => look( 'look-marquee', 960, async ( page ) => {
@@ -310,7 +304,7 @@ await picture( 'sizing-1', ( path ) => look( 'look-sizes', 800, async ( page ) =
 await picture( 'sizing-2', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
 	await insert( content.gallery );
 	await select( GALLERY );
-	const side = page.locator( '.interface-complementary-area' );
+	const side = await settings( page );
 	const controls = side.locator( '.components-range-control' );
 	await controls.last().scrollIntoViewIfNeeded();
 	await page.mouse.move( 2, 2 );
@@ -335,19 +329,17 @@ await picture( 'logo-files-1', async ( path ) => {
 	} );
 } );
 
-await picture( 'alt-text-1', ( path ) => visit( 1100, 800, 2, async ( page ) => {
-	await page.goto( origin + '/wp-admin/upload.php' );
-	await page.addStyleTag( { content: '#wpadminbar{display:none!important}' } );
-	const [ logo ] = await page.evaluate( () => window.wp.apiFetch( { path: '/wp/v2/media?search=Pinewave&media_type=image' } ) );
-	await page.goto( origin + '/wp-admin/upload.php?item=' + logo.id );
-	const details = page.locator( '.attachment-details' );
-	await details.locator( '.attachment-info' ).waitFor();
-	await page.waitForTimeout( 2000 );
-	await page.evaluate( () => document.activeElement.blur() );
-	const modal = await page.locator( '.media-modal-content' ).boundingBox();
-	const field = await details.locator( '.setting[data-setting="alt"]' ).boundingBox();
-	const help = await details.locator( '#alt-text-description' ).boundingBox();
-	await shoot( page, path, { x: modal.x, y: modal.y, width: modal.width, height: Math.max( field.y + field.height, help.y + help.height ) + 8 - modal.y } );
+await picture( 'alt-text-2', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
+	await insert( content.gallery );
+	await select( LOGO, 4 );
+	const side = page.locator( '.interface-complementary-area' );
+	const field = side.getByRole( 'textbox', { name: 'Alternative text' } );
+	await field.waitFor();
+	await page.mouse.move( 2, 2 );
+	await page.waitForTimeout( 600 );
+	const clip = await around( page, [ side.locator( '.block-editor-block-card' ), side.locator( '.components-tools-panel' ).filter( { has: page.getByRole( 'textbox', { name: 'Alternative text' } ) } ) ], 0 );
+	const box = await side.boundingBox();
+	await shoot( page, path, { x: box.x + 1, width: box.width - 1, y: clip.y + 1, height: clip.height + 11 } );
 } ) );
 
 await picture( 'gallery-to-logos-1', ( path ) => write( { width: 1000 }, async ( { page, canvas, content, select, toolbar } ) => {
