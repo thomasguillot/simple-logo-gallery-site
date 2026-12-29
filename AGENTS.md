@@ -23,7 +23,7 @@ A draft lands in `dist-draft/` and has a page with every component at `/draft/co
 | `mark.svg` | The icon of the block, on the background of the site: beside the name in the header, and as the icon of the tab. It is drawn like `src/icon.js` of the plugin |
 | `social.mjs` | What the social image shows |
 | `src/logos/` | The logos on the home page. Every company is made up |
-| `src/components/`, `src/home.css`, `src/home.ts` | The logo rows of the home page |
+| `src/components/`, `src/home.css`, `src/home.ts` | The logo rows of the home page, and on small screens the logos before the figures |
 | `scripts/site.php` | The site that the pictures are taken of |
 | `scripts/generate.mjs` | Reads the plugin and writes its facts and the design |
 | `scripts/pictures.mjs` | Takes the pictures |
