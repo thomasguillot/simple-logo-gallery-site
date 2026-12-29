@@ -23,8 +23,8 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 
 <Base title="a logo row that looks even, for WordPress" description="A WordPress block that sizes each logo by how big it looks, so that logos of every shape make one even row. No JavaScript on your site.">
 	<Lead title="A logo row that looks even" headlineFirst>
-		<div slot="stage" class="logo-stage">
-			<LogoRow id="hero-row" style="--slg-size:clamp(22px,4vw,56px);--slg-gap:calc(var(--slg-size)*.55);--slg-size-sm:30px;--slg-gap-sm:18px" />
+		<div slot="stage" class="logo-stage" role="group" aria-label="Example logos">
+			<LogoRow id="hero-row" style="--slg-size:clamp(24px,4.4vw,61px);--slg-gap:calc(var(--slg-size)*.55);--slg-size-sm:30px;--slg-gap-sm:18px" />
 			<fieldset class="picker" id="hero-mode" aria-label="The same logos" hidden>
 				<label><input type="radio" name="mode" value="height" autocomplete="off" /><span>Without the plugin</span></label>
 				<label><input type="radio" name="mode" value="balanced" checked autocomplete="off" /><span>With the plugin</span></label>
