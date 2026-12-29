@@ -47,6 +47,7 @@ In full: `npm run sources`, `npm run generate`, `npm run docs`, `npm run picture
 - WordPress runs in throwaway sites that the scripts start and delete. They share a port, so run one at a time. The scripts that take pictures need a browser once: `npx playwright-core install chromium`.
 - A script checks what it needs before it changes anything, and replaces its old output only when the new one is complete.
 - `generated/data/made-from.json` holds the commit that each part was made from. The build fails when a product has moved on.
+- The build also makes `llms.txt`, `llms-full.txt` and a Markdown version of every page. Never edit them. The versions come from the product through `npm run generate`, the tagline is in `family.json`, and what else the product needs (`alone`), the license and the sidebar are in `site.config.mjs`. After a change to any of these, read `dist/llms.txt` before you publish: its first lines have to be true, and every page has to be in the right group. The files go live only when the site is published, so publish it after every release.
 - When a control in the editor gets another name, `npm run pictures` says which picture it could not take. It does not notice an ugly crop, so look at every new picture.
 
 ## Check it
