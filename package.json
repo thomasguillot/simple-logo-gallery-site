@@ -23,6 +23,6 @@
 		"social": "site social"
 	},
 	"dependencies": {
-		"documentation-site": "github:thomasguillot/documentation-site#1.0.0"
+		"documentation-site": "github:thomasguillot/documentation-site#2.3.0"
 	}
 }
