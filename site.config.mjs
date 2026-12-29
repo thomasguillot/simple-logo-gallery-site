@@ -48,7 +48,7 @@ export default defineSite( {
 				{ text: 'Set up a marquee', href: '/marquee/', doc: 'marquee.md', keywords: 'scroll carousel pause speed loop' },
 				{ text: 'Change size and spacing', href: '/sizing/', doc: 'sizing.md', keywords: 'big small gap mobile' },
 				{ text: 'How the sizing works', href: '/how-sizing-works/', doc: 'how-sizing-works.md', keywords: 'too big too small balance measure' },
-				{ text: 'Show logos in one color', href: '/one-color-logos/', doc: 'one-color-logos.md', keywords: 'duotone white gray dark section' },
+				{ text: 'Show logos in one color', href: '/one-color-logos/', doc: 'one-color-logos.md', keywords: 'duotone white gray dark section background color' },
 			],
 		},
 		{
