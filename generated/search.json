@@ -340,7 +340,7 @@
 				},
 				{
 					"heading": "after-the-file-changed",
-					"content": "A plugin replaced the file in the Media Library, an hour or more after you last saved the page."
+					"content": "A plugin replaced the file in the Media Library, an hour or more after you last saved the page with that logo on it."
 				},
 				{
 					"heading": "after-the-file-changed",
@@ -797,7 +797,7 @@
 				},
 				{
 					"heading": "add-it-to-another-page",
-					"content": "Choose **Patterns**, then **Site patterns**. In WordPress 7.0, it is called **My patterns**."
+					"content": "Choose **Patterns**, then **Site patterns**. Before WordPress 7.2, it is called **My patterns**."
 				},
 				{
 					"heading": "add-it-to-another-page",
@@ -1018,7 +1018,7 @@
 				},
 				{
 					"heading": "make-the-gallery-wider",
-					"content": "Click the gallery and choose **Align block** in the toolbar. In WordPress 7.0, it is called **Align**."
+					"content": "Click the gallery and choose **Align block** in the toolbar. Before WordPress 7.2, it is called **Align**."
 				},
 				{
 					"heading": "make-the-gallery-wider",
@@ -1329,7 +1329,7 @@
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: duotone white gray dark section"
+					"content": "Keywords: duotone white gray dark section background color"
 				},
 				{
 					"content": "This page is for site owners and editors. The tool is WordPress's **Duotone**, which repaints pictures with two colors. Your files do not change."
@@ -1845,7 +1845,12 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute            | Value                                       |\n| -------------------- | ------------------------------------------- |\n| `singleRow`, `logos` | Read from galleries saved by older versions |",
+					"content": "| Attribute   | Value                                                                                        |\n| ----------- | -------------------------------------------------------------------------------------------- |\n| `singleRow` | Still saved as `true` with One row. `layout` decides, and `singleRow` counts only without it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "gallery-attributes",
+					"content": "| Attribute | Value                                       |\n| --------- | ------------------------------------------- |\n| `logos`   | Read from galleries saved by older versions |",
 					"table": "table-0"
 				},
 				{
@@ -1924,7 +1929,7 @@
 				},
 				{
 					"heading": "measuring",
-					"content": "The file is on the same server and was changed at least an hour after the post was saved, and within two minutes of its item in the Media Library. Plugins that replace a file write both. The time of the file alone is no proof, because copying a site or restoring a backup makes every file new. This only counts for a gallery in the post itself."
+					"content": "The file is on the same server and was changed at least an hour after the post was saved, and within two minutes of its item in the Media Library. Plugins that replace a file write both. The time of the file alone is no proof, because copying a site or restoring a backup makes every file new. This only counts for a gallery in the post itself, and for a logo that the saved post has with the same address and numbers."
 				},
 				{
 					"heading": "measuring",
@@ -2061,7 +2066,7 @@
 				},
 				{
 					"heading": "change-the-plugin",
-					"content": "The README says how to build the plugin, run the checks and find your way around the code."
+					"content": "The README says how to build the plugin and find your way around the code. AGENTS.md says what to run before a pull request."
 				},
 				{
 					"heading": "commit-messages",
