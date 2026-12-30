@@ -203,7 +203,7 @@
 				},
 				{
 					"heading": "add-logos",
-					"content": "In the Media Library, pick logos and choose **Add to gallery**. You see all the logos of the gallery, with the new ones at the end."
+					"content": "In the Media Library, pick logos and choose **Add to gallery**. You see all the logos of the gallery, with the new ones at the end. On a slow connection, logos that the gallery has can be missing here. They stay in the gallery, in their places."
 				},
 				{
 					"heading": "add-logos",
@@ -215,7 +215,7 @@
 				},
 				{
 					"heading": "add-logos",
-					"content": "A logo whose file is not in this site's Media Library, such as one in content copied from another site, is not listed in the window. It stays in the gallery, ahead of the listed logos. Move or remove it on the page."
+					"content": "A logo whose file is not in this site's Media Library, such as one in content copied from another site, is not listed in the window. It stays in the gallery, behind the logo it followed. The same goes for a logo that is still uploading. Move or remove them on the page."
 				},
 				{
 					"heading": "add-logos",
@@ -239,7 +239,7 @@
 				},
 				{
 					"heading": "add-one-logo-next-to-another",
-					"content": "An empty logo goes away when you click something else. The plus needs WordPress 7.2. Before that, choose **Add** in the toolbar of the gallery and move the logo."
+					"content": "An empty logo goes away when you click something else, unless you gave it a name with **Rename**. The plus needs WordPress 7.2. Before that, choose **Add** in the toolbar of the gallery and move the logo."
 				},
 				{
 					"heading": "use-the-list-in-the-sidebar",
@@ -732,7 +732,7 @@
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
-					"content": "The order, links and alternative text stay. Captions do not come along. Wide and full width stay, and so do a background color and a duotone, also one of a single image. A link that opened in a new tab still does."
+					"content": "The order, links and alternative text stay. Captions do not come along. Wide and full width stay, and so do a background color and a duotone, also one of a single image. A link that opened in a new tab still does. An image that you hid stays hidden, and one that you renamed keeps its name."
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
@@ -744,7 +744,7 @@
 				},
 				{
 					"heading": "turn-logos-back-into-a-gallery",
-					"content": "Choose **Gallery**. Order, links, alternative text, a background color, duotones and wide or full width stay. Sizes, spacing and layout do not."
+					"content": "Choose **Gallery**. Order, links, alternative text, a background color, duotones and wide or full width stay, and so do names and hidden logos. Sizes, spacing and layout do not."
 				}
 			],
 			"headings": [
@@ -1864,7 +1864,7 @@
 				},
 				{
 					"heading": "logo-attributes",
-					"content": "| Attribute | Value                                                                                                                                          |\n| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |\n| `blob`    | Only in the editor, never saved: the temporary address of a file while it uploads. A logo with neither `id`, `url` nor `metadata` is not saved |",
+					"content": "| Attribute | Value                                                                                                                                                                                            |\n| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `blob`    | Only in the editor, never saved: the temporary address of a file while it uploads. A logo with neither `id`, `url` nor `metadata` is not saved, and goes away when a post that has one is opened |",
 					"table": "table-1"
 				},
 				{
@@ -1908,8 +1908,13 @@
 					"table": "table-1"
 				},
 				{
+					"heading": "logo-attributes",
+					"content": "| Attribute  | Value                                                                                                                                                     |\n| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `metadata` | WordPress's own data, such as the name of the logo in `name` and where it is hidden in `blockVisibility`. A logo that has it stays, also without an image |",
+					"table": "table-1"
+				},
+				{
 					"heading": "measuring",
-					"content": "The editor measures a logo with logo-soup when it has no size. An image with a solid background gets no `crop` and no `dy`. If the browser may not read the pixels of an image, only its width and height are used."
+					"content": "The editor measures a logo with logo-soup when it has no size. Saving waits for that, for a short time only. An image with a solid background gets no `crop` and no `dy`. If the browser may not read the pixels of an image, only its width and height are used."
 				},
 				{
 					"heading": "measuring",
@@ -1933,7 +1938,7 @@
 				},
 				{
 					"heading": "measuring",
-					"content": "A change without proof goes unnoticed. The change is not an undo step, and it is saved with the post. A file whose pixels cannot be read changes nothing. The same goes for a logo that is locked against editing. Sizes that code writes by hand are replaced too when they do not fit the proportions of the file."
+					"content": "A change without proof goes unnoticed. The change is no undo step of its own, and it is saved with the post. A file whose pixels cannot be read changes nothing. The same goes for a logo that is locked against editing. Sizes that code writes by hand are replaced too when they do not fit the proportions of the file."
 				},
 				{
 					"heading": "measuring",
@@ -1973,7 +1978,7 @@
 				},
 				{
 					"heading": "compatibility",
-					"content": "In feeds, a marquee is printed as a wrapping list, so each logo appears once."
+					"content": "In feeds, a marquee is printed as a wrapping list, so each logo appears once. Feeds have no stylesheet, so images are not cropped there. They have a `width` and a `height` instead, in which the artwork has its size. An image that would be larger than 600 pixels is made smaller as a whole. A logo without a size has only a `height`."
 				},
 				{
 					"heading": "compatibility",
@@ -2058,7 +2063,31 @@
 				},
 				{
 					"heading": "change-the-plugin",
-					"content": "Before a larger change, open an issue. It saves you work that may not fit."
+					"content": "Before a larger change, open an issue. It saves you work that may not fit. A change is larger when it does one of these:"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "adds, removes or renames a setting, a layout or a button"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "changes how galleries look on pages that exist"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "changes what is saved in posts"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "adds a library, or JavaScript for visitors"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "raises the lowest version of WordPress or PHP"
+				},
+				{
+					"heading": "change-the-plugin",
+					"content": "A fix, a test, a better sentence or a translation needs no issue."
 				},
 				{
 					"heading": "change-the-plugin",
