@@ -1,6 +1,6 @@
 [
 	{
-		"title": "Install Simple Logo Gallery",
+		"title": "Install Evenr Logo Gallery",
 		"description": "Put the plugin on your site.",
 		"url": "/install/",
 		"structuredData": {
@@ -25,7 +25,7 @@
 				},
 				{
 					"heading": "install-the-plugin",
-					"content": "Download `simple-logo-gallery.zip` from the latest release. Keep it zipped."
+					"content": "Download `evenr-logo-gallery.zip` from the latest release. Keep it zipped."
 				},
 				{
 					"heading": "install-the-plugin",
@@ -41,7 +41,7 @@
 				},
 				{
 					"heading": "install-the-plugin",
-					"content": "Choose **Activate Plugin**. You return to the list of plugins, with Simple Logo Gallery active."
+					"content": "Choose **Activate Plugin**. You return to the list of plugins, with Evenr Logo Gallery active."
 				},
 				{
 					"heading": "install-the-plugin",
@@ -49,7 +49,7 @@
 				},
 				{
 					"heading": "update-the-plugin",
-					"content": "Simple Logo Gallery is downloaded from GitHub for now, so WordPress does not tell you about new versions."
+					"content": "Evenr Logo Gallery is downloaded from GitHub for now, so WordPress does not tell you about new versions."
 				},
 				{
 					"heading": "update-the-plugin",
@@ -126,7 +126,7 @@
 				},
 				{
 					"heading": "add-the-block",
-					"content": "Search for **logo** and choose **Simple Logo Gallery**. An empty box appears on the page. You can also type `/logo` on an empty line."
+					"content": "Search for **logo** and choose **Evenr Logo Gallery**. An empty box appears on the page. You can also type `/logo` on an empty line."
 				},
 				{
 					"heading": "add-your-logos",
@@ -623,20 +623,12 @@
 				{
 					"heading": "linked-logos",
 					"content": "A link needs a name. If a linked logo has no alternative text, visitors get the title of the image in the Media Library, or the name of the file. Fill in the alternative text so that people hear the name of the organization."
-				},
-				{
-					"heading": "logos-added-before-version-160",
-					"content": "They follow the Media Library: change the text there, and it changes on your site. The field shows that text. When you change it in the sidebar, the logo has a text of its own, like a new one."
 				}
 			],
 			"headings": [
 				{
 					"id": "linked-logos",
 					"content": "Linked logos"
-				},
-				{
-					"id": "logos-added-before-version-160",
-					"content": "Logos added before version 1.6.0"
 				}
 			]
 		}
@@ -671,7 +663,7 @@
 				},
 				{
 					"heading": "what-the-block-does",
-					"content": "A marquee has a pause button for the keyboard and screen readers. Its name is **Pause logos**. In a gallery that you add in the editor, others see it only when you turn it on."
+					"content": "A marquee has a pause button for the keyboard and screen readers. Its name is **Pause logos**. Others see it only when you turn it on."
 				},
 				{
 					"heading": "what-the-block-does",
@@ -728,7 +720,7 @@
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
-					"content": "Under **Transform to**, choose **Simple Logo Gallery**. The images become logos, sized to match."
+					"content": "Under **Transform to**, choose **Evenr Logo Gallery**. The images become logos, sized to match."
 				},
 				{
 					"heading": "from-a-gallery-or-from-image-blocks",
@@ -906,7 +898,7 @@
 				},
 				{
 					"heading": "the-galleries-are-gone-from-the-site",
-					"content": "Check under **Plugins** that Simple Logo Gallery is active."
+					"content": "Check under **Plugins** that Evenr Logo Gallery is active."
 				},
 				{
 					"heading": "still-stuck",
@@ -1123,7 +1115,7 @@
 				},
 				{
 					"heading": "the-pause-button",
-					"content": "A gallery that you add in the editor does not show it. Turn on **Show pause button** to show it to everybody. Some visitors cannot read or use a page while something on it keeps moving, and accessibility rules such as WCAG 2.2.2 ask for a way to stop it."
+					"content": "A gallery does not show it at first. Turn on **Show pause button** to show it to everybody. Some visitors cannot read or use a page while something on it keeps moving, and accessibility rules such as WCAG 2.2.2 ask for a way to stop it."
 				},
 				{
 					"heading": "the-pause-button",
@@ -1136,10 +1128,6 @@
 				{
 					"heading": "the-pause-button",
 					"content": "Someone who uses only touch cannot stop the logos, and with a mouse they stop only under the pointer. This does not fully meet WCAG 2.2.2."
-				},
-				{
-					"heading": "the-pause-button",
-					"content": "A gallery saved without this setting shows the button. That is one from before new galleries started with it off, or one written by hand or by code."
 				},
 				{
 					"heading": "the-pause-button",
@@ -1469,12 +1457,7 @@
 				},
 				{
 					"heading": "classes",
-					"content": "All names below start with `wp-block-simple-logo-gallery`."
-				},
-				{
-					"heading": "classes",
-					"content": "| Class           | On          |\n| --------------- | ----------- |\n| `-logo-gallery` | The gallery |",
-					"table": "table-0"
+					"content": "The gallery has the class `wp-block-evenr-logo-gallery`. The other names below start with it."
 				},
 				{
 					"heading": "classes",
@@ -1547,52 +1530,52 @@
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property                  | Set on          | What it is                     |\n| ------------------------- | --------------- | ------------------------------ |\n| `--slg-size`, `--slg-gap` | Gallery, inline | **Size** and **Block spacing** |",
+					"content": "| Property                  | Set on          | What it is                     |\n| ------------------------- | --------------- | ------------------------------ |\n| `--elg-size`, `--elg-gap` | Gallery, inline | **Size** and **Block spacing** |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property                        | Set on          | What it is                                 |\n| ------------------------------- | --------------- | ------------------------------------------ |\n| `--slg-size-sm`, `--slg-gap-sm` | Gallery, inline | Only when **Size on small screens** is set |",
+					"content": "| Property                        | Set on          | What it is                                 |\n| ------------------------------- | --------------- | ------------------------------------------ |\n| `--elg-size-sm`, `--elg-gap-sm` | Gallery, inline | Only when **Size on small screens** is set |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property                                  | Set on              | What it is                             |\n| ----------------------------------------- | ------------------- | -------------------------------------- |\n| `--slg-current-size`, `--slg-current-gap` | Gallery, stylesheet | The values in use at this screen width |",
+					"content": "| Property                                  | Set on              | What it is                             |\n| ----------------------------------------- | ------------------- | -------------------------------------- |\n| `--elg-current-size`, `--elg-current-gap` | Gallery, stylesheet | The values in use at this screen width |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property      | Set on          | What it is      |\n| ------------- | --------------- | --------------- |\n| `--slg-count` | Gallery, inline | Number of logos |",
+					"content": "| Property      | Set on          | What it is      |\n| ------------- | --------------- | --------------- |\n| `--elg-count` | Gallery, inline | Number of logos |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property           | Set on          | What it is                                                                                                       |\n| ------------------ | --------------- | ---------------------------------------------------------------------------------------------------------------- |\n| `--slg-background` | Gallery, inline | Its background color, for the pause button. Absent without one, and when the color is more than half transparent |",
+					"content": "| Property           | Set on          | What it is                                                                                                       |\n| ------------------ | --------------- | ---------------------------------------------------------------------------------------------------------------- |\n| `--elg-background` | Gallery, inline | Its background color, for the pause button. Absent without one, and when the color is more than half transparent |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property             | Set on       | What it is                                 |\n| -------------------- | ------------ | ------------------------------------------ |\n| `--slg-w`, `--slg-h` | Logo, inline | Width and height, as multiples of the size |",
+					"content": "| Property             | Set on       | What it is                                 |\n| -------------------- | ------------ | ------------------------------------------ |\n| `--elg-w`, `--elg-h` | Logo, inline | Width and height, as multiples of the size |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property   | Set on       | What it is                        |\n| ---------- | ------------ | --------------------------------- |\n| `--slg-dy` | Logo, inline | Move up, as a share of the height |",
+					"content": "| Property   | Set on       | What it is                        |\n| ---------- | ------------ | --------------------------------- |\n| `--elg-dy` | Logo, inline | Move up, as a share of the height |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property     | Set on                                         | What it is                                                                                                                             |\n| ------------ | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |\n| `--slg-edge` | Full-width marquee with a visible pause button | What the theme keeps to the edge of the screen: the larger of `--wp--style--root--padding-left` and `--wp--style--root--padding-right` |",
+					"content": "| Property     | Set on                                         | What it is                                                                                                                             |\n| ------------ | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |\n| `--elg-edge` | Full-width marquee with a visible pause button | What the theme keeps to the edge of the screen: the larger of `--wp--style--root--padding-left` and `--wp--style--root--padding-right` |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property     | Set on  | What it is                                        |\n| ------------ | ------- | ------------------------------------------------- |\n| `--slg-fade` | Marquee | Width of the fade at each end, 1.5 times the size |",
+					"content": "| Property     | Set on  | What it is                                        |\n| ------------ | ------- | ------------------------------------------------- |\n| `--elg-fade` | Marquee | Width of the fade at each end, 1.5 times the size |",
 					"table": "table-2"
 				},
 				{
 					"heading": "custom-properties",
-					"content": "| Property                                         | Set on          | What it is                                    |\n| ------------------------------------------------ | --------------- | --------------------------------------------- |\n| `--slg-marquee-duration`, `--slg-marquee-repeat` | Marquee, inline | Seconds for one loop, and copies in each half |",
+					"content": "| Property                                         | Set on          | What it is                                    |\n| ------------------------------------------------ | --------------- | --------------------------------------------- |\n| `--elg-marquee-duration`, `--elg-marquee-repeat` | Marquee, inline | Seconds for one loop, and copies in each half |",
 					"table": "table-2"
 				},
 				{
@@ -1601,15 +1584,15 @@
 				},
 				{
 					"heading": "custom-properties",
-					"content": "A full-width marquee with a visible pause button has padding at its end: `--slg-edge`, the safe area of the screen or 16px, whichever is the largest. This rule has no specificity either, so padding of the block, of the theme or for a background color replaces it. In other widths, the button ends where the content ends. Between the logos and the button there are 16px."
+					"content": "A full-width marquee with a visible pause button has padding at its end: `--elg-edge`, the safe area of the screen or 16px, whichever is the largest. This rule has no specificity either, so padding of the block, of the theme or for a background color replaces it. In other widths, the button ends where the content ends. Between the logos and the button there are 16px."
 				},
 				{
 					"heading": "custom-properties",
-					"content": "The pause button has the color of the text. With `--slg-background` it is black or white instead, in browsers with `contrast-color()` or relative colors. Its hover and its focus ring follow."
+					"content": "The pause button has the color of the text. With `--elg-background` it is black or white instead, in browsers with `contrast-color()` or relative colors. Its hover and its focus ring follow."
 				},
 				{
 					"heading": "custom-properties",
-					"content": "A background for all galleries, from `theme.json` or the Styles of the site, prints no class and no `--slg-background`. Set the padding there too, and the color of the pause button with your CSS."
+					"content": "A background for all galleries, from `theme.json` or the Styles of the site, prints no class and no `--elg-background`. Set the padding there too, and the color of the pause button with your CSS."
 				},
 				{
 					"heading": "custom-properties",
@@ -1636,7 +1619,7 @@
 				},
 				{
 					"heading": "custom-properties",
-					"content": "An inline value beats your stylesheet unless you use `!important`. To change sizes by screen width, set `--slg-current-size` and `--slg-current-gap` in your own media query."
+					"content": "An inline value beats your stylesheet unless you use `!important`. To change sizes by screen width, set `--elg-current-size` and `--elg-current-gap` in your own media query."
 				}
 			],
 			"headings": [
@@ -1721,7 +1704,7 @@
 				},
 				{
 					"heading": "change-the-output-in-php",
-					"content": "The plugin has no hooks of its own. WordPress's `render_block` filters apply, such as `render_block_simple-logo-gallery/logo-gallery`."
+					"content": "The plugin has no hooks of its own. WordPress's `render_block` filters apply, such as `render_block_evenr/logo-gallery`."
 				},
 				{
 					"heading": "show-the-pause-button-on-every-marquee",
@@ -1729,7 +1712,7 @@
 				},
 				{
 					"heading": "show-the-pause-button-on-every-marquee",
-					"content": "Every marquee then shows the button to everybody, also one whose author turned **Show pause button** off. The code cannot tell that apart from the setting a new gallery starts with. Nothing saved changes: the editor still shows the setting as it was, and without the code each gallery is as before. Galleries in other layouts have no button."
+					"content": "Every marquee then shows the button to everybody, also one whose author turned **Show pause button** off. The code cannot tell that apart from the default. Nothing saved changes: the editor still shows the setting as it was, and without the code each gallery is as before. Galleries in other layouts have no button."
 				}
 			],
 			"headings": [
@@ -1786,7 +1769,7 @@
 				},
 				{
 					"heading": "in-the-post",
-					"content": "Only these comments are saved, so nothing shows without the plugin. The plugin adds no options, tables or post meta. It adds one read-only field to images in the REST API, for the editor: `simple_logo_gallery_has_alt` says whether the image has or had an alternative text."
+					"content": "Only these comments are saved, so nothing shows without the plugin. The plugin adds no options, tables or post meta."
 				},
 				{
 					"heading": "gallery-attributes",
@@ -1805,7 +1788,7 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute | Value                                                     |\n| --------- | --------------------------------------------------------- |\n| `gap`     | 0 to 128. New galleries are saved with 32. Without it, 16 |",
+					"content": "| Attribute | Value                |\n| --------- | -------------------- |\n| `gap`     | 0 to 128, default 32 |",
 					"table": "table-0"
 				},
 				{
@@ -1825,7 +1808,7 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute            | Value                                                                                             |\n| -------------------- | ------------------------------------------------------------------------------------------------- |\n| `marqueePauseButton` | Whether everybody sees the pause button. New galleries are saved with `false`. Without it, `true` |",
+					"content": "| Attribute            | Value                                                    |\n| -------------------- | -------------------------------------------------------- |\n| `marqueePauseButton` | Whether everybody sees the pause button, default `false` |",
 					"table": "table-0"
 				},
 				{
@@ -1845,16 +1828,6 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute   | Value                                                                                        |\n| ----------- | -------------------------------------------------------------------------------------------- |\n| `singleRow` | Still saved as `true` with One row. `layout` decides, and `singleRow` counts only without it |",
-					"table": "table-0"
-				},
-				{
-					"heading": "gallery-attributes",
-					"content": "| Attribute | Value                                       |\n| --------- | ------------------------------------------- |\n| `logos`   | Read from galleries saved by older versions |",
-					"table": "table-0"
-				},
-				{
-					"heading": "gallery-attributes",
 					"content": "A number outside its limits is brought to the nearest one."
 				},
 				{
@@ -1870,11 +1843,6 @@
 				{
 					"heading": "logo-attributes",
 					"content": "| Attribute | Value                                         |\n| --------- | --------------------------------------------- |\n| `alt`     | The alternative text. Absent when it is empty |",
-					"table": "table-1"
-				},
-				{
-					"heading": "logo-attributes",
-					"content": "| Attribute   | Value                                                                                          |\n| ----------- | ---------------------------------------------------------------------------------------------- |\n| `hasOwnAlt` | `true` when `alt` belongs to the logo, also when it is empty. Without it, see Alternative text |",
 					"table": "table-1"
 				},
 				{
@@ -1942,23 +1910,15 @@
 				},
 				{
 					"heading": "measuring",
-					"content": "Galleries saved by version 1 have no measurements. They are sized from the dimensions of the attachment until the post is saved in the editor."
+					"content": "A logo without measurements, such as one that code writes, is sized from the dimensions of the attachment until the post is saved in the editor."
 				},
 				{
 					"heading": "alternative-text",
-					"content": "A logo that is added, replaced or made from an Image block is saved with `hasOwnAlt`, and so is one whose text is changed in the sidebar. Its `alt` is what visitors get."
-				},
-				{
-					"heading": "alternative-text",
-					"content": "A logo saved before 1.6.0 has no `hasOwnAlt`. The text of its image in the Media Library wins over its `alt`, also when it was cleared there. The `alt` counts when the image never had a text, or when there is no matching image. Opening or saving the post does not add `hasOwnAlt`. The logos in the attribute `logos` of version 1 work the same way."
+					"content": "The `alt` of a logo is what visitors get. A logo that is added or replaced starts with the text that its image has in the Media Library, and one made from an Image block keeps the text of that block."
 				},
 				{
 					"heading": "alternative-text",
 					"content": "Without a text, a linked logo is named after the title of the image, its file or the host of the link."
-				},
-				{
-					"heading": "alternative-text",
-					"content": "Code that writes logos sets both: `\"alt\":\"Quillby\",\"hasOwnAlt\":true`. Versions before 1.6.0 ignore `hasOwnAlt`, follow the Media Library, and drop it when the post is saved in the editor."
 				},
 				{
 					"heading": "finding-the-image",
@@ -2035,7 +1995,7 @@
 					"content": "Keywords: bug issue pull request help"
 				},
 				{
-					"content": "Simple Logo Gallery is free software. Help is welcome, and small things count."
+					"content": "Evenr Logo Gallery is free software. Help is welcome, and small things count."
 				},
 				{
 					"heading": "report-a-problem",
@@ -2103,7 +2063,7 @@
 				},
 				{
 					"heading": "license",
-					"content": "Simple Logo Gallery is under the GNU GPL, version 2 or later. What you contribute is under the same license."
+					"content": "Evenr Logo Gallery is under the GNU GPL, version 2 or later. What you contribute is under the same license."
 				}
 			],
 			"headings": [
