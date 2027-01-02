@@ -8,7 +8,7 @@ import { root } from 'documentation-site/config';
 import { folderOf } from 'documentation-site/files';
 import { api, close, editor, finish, open, origin, sharp, show, visit } from 'documentation-site/playground';
 
-const source = folderOf( 'simple-logo-gallery' );
+const source = folderOf( 'evenr-logo-gallery' );
 const only = process.argv.slice( 2 );
 const out = join( root, 'images' );
 const failed = [];
@@ -16,7 +16,7 @@ mkdirSync( out, { recursive: true } );
 
 const work = mkdtempSync( join( tmpdir(), 'logos-' ) );
 process.on( 'exit', () => rmSync( work, { recursive: true, force: true } ) );
-const plugin = join( work, 'simple-logo-gallery' );
+const plugin = join( work, 'evenr-logo-gallery' );
 cpSync( source, plugin, { recursive: true, filter: ( path ) => ! [ 'node_modules', '.git', 'release' ].includes( basename( path ) ) } );
 const run = ( command, ...args ) => execFileSync( command, args, { cwd: plugin, stdio: [ 'ignore', 'ignore', 'inherit' ] } );
 if ( ! existsSync( join( plugin, 'build' ) ) ) {
@@ -37,12 +37,12 @@ await sharp( Buffer.from( boxed ) ).jpeg( { quality: 92 } ).toFile( join( media,
 
 await open( [
 	{ step: 'installPlugin', pluginData: { resource: 'wordpress.org/plugins', slug: 'simple-local-avatars' }, options: { activate: true } },
-	{ step: 'activatePlugin', pluginPath: 'simple-logo-gallery/simple-logo-gallery.php' },
-	{ step: 'wp-cli', command: 'wp eval-file /wordpress/wp-content/plugins/simple-logo-gallery/demo/seed.php' },
-	{ step: 'runPHP', code: '<?php require "/wordpress/wp-load.php"; wp_set_current_user( 1 ); slg_site_seed();' },
+	{ step: 'activatePlugin', pluginPath: 'evenr-logo-gallery/evenr-logo-gallery.php' },
+	{ step: 'wp-cli', command: 'wp eval-file /wordpress/wp-content/plugins/evenr-logo-gallery/demo/seed.php' },
+	{ step: 'runPHP', code: '<?php require "/wordpress/wp-load.php"; wp_set_current_user( 1 ); elg_site_seed();' },
 	{ step: 'installTheme', themeData: { resource: 'wordpress.org/themes', slug: 'ipsum' }, options: { activate: true } },
 ], [
-	[ plugin, 'plugins/simple-logo-gallery' ],
+	[ plugin, 'plugins/evenr-logo-gallery' ],
 	[ media, 'seed-media' ],
 	[ join( root, 'scripts/site.php' ), 'mu-plugins/site.php' ],
 ] );
@@ -63,7 +63,7 @@ async function picture( name, task ) {
 
 /** Shows the address of a made-up site instead of the one of the throwaway site. */
 const disguise = ( page ) => page.evaluate( ( local ) => {
-	const swap = ( text ) => text.replaceAll( local, 'https://simple-logo-gallery.yourgroovydomain.com' );
+	const swap = ( text ) => text.replaceAll( local, 'https://evenr-logo-gallery.yourgroovydomain.com' );
 	const walker = document.createTreeWalker( document.body, NodeFilter.SHOW_TEXT );
 	for ( let node = walker.nextNode(); node; node = walker.nextNode() ) {
 		if ( node.data.includes( local ) ) {
@@ -106,15 +106,15 @@ async function write( { width = 1280, height = 900, sidebar = false, title = fal
 		}, sidebar );
 		await page.addStyleTag( { content: '.components-snackbar-list{display:none!important}' } );
 		await page.waitForTimeout( 800 );
-		const content = await api( page, '/slg-site/v1/content' );
+		const content = await api( page, '/elg-site/v1/content' );
 		const canvas = () => page.frames().find( ( frame ) => frame.name() === 'editor-canvas' ) ?? page.mainFrame();
 		if ( ! title ) {
 			await canvas().addStyleTag( { content: '.editor-visual-editor__post-title-wrapper{visibility:hidden}' } );
 		}
 		const kit = {
 			page, canvas, content,
-			gallery: () => canvas().locator( '.wp-block-simple-logo-gallery-logo-gallery' ).first(),
-			logo: ( index ) => canvas().locator( '.wp-block-simple-logo-gallery__item' ).nth( index ),
+			gallery: () => canvas().locator( '.wp-block-evenr-logo-gallery' ).first(),
+			logo: ( index ) => canvas().locator( '.wp-block-evenr-logo-gallery__item' ).nth( index ),
 			toolbar: () => page.locator( '.block-editor-block-contextual-toolbar' ).first(),
 			pause: ( time = 600 ) => page.waitForTimeout( time ),
 			insert: async ( markup, attributes = {} ) => {
@@ -160,8 +160,8 @@ const settings = async ( page ) => {
 	await page.waitForTimeout( 600 );
 	return side;
 };
-const GALLERY = 'simple-logo-gallery/logo-gallery';
-const LOGO = 'simple-logo-gallery/logo';
+const GALLERY = 'evenr/logo-gallery';
+const LOGO = 'evenr/logo';
 
 /** Public pages, signed out, without the header and footer of the theme. */
 const look = ( slug, width, task ) => visit( width, 900, 2, async ( page, context ) => {
@@ -180,13 +180,13 @@ const band = async ( page, locators, edge ) => ( { ...await around( page, locato
 await picture( 'install-1', ( path ) => visit( 960, 800, 2, async ( page ) => {
 	await page.goto( origin + '/wp-admin/plugin-install.php?tab=upload' );
 	await page.addStyleTag( { content: '#wpadminbar,.notice,#screen-meta-links{display:none!important}html.wp-toolbar{padding-top:0!important}' } );
-	await page.locator( 'input[type=file]' ).setInputFiles( join( plugin, 'release/simple-logo-gallery.zip' ) );
+	await page.locator( 'input[type=file]' ).setInputFiles( join( plugin, 'release/evenr-logo-gallery.zip' ) );
 	await page.waitForTimeout( 500 );
 	await shoot( page, path, await around( page, [ page.locator( '.wrap > h1' ), page.locator( '.upload-plugin form' ), page.locator( '.upload-plugin p' ).first() ], 20 ) );
 } ) );
 
 await picture( 'first-gallery-1', ( path ) => write( {}, async ( { page, gallery, select } ) => {
-	await page.evaluate( () => window.wp.data.dispatch( 'core/block-editor' ).insertBlock( window.wp.blocks.createBlock( 'simple-logo-gallery/logo-gallery', { gap: 32 } ) ) );
+	await page.evaluate( () => window.wp.data.dispatch( 'core/block-editor' ).insertBlock( window.wp.blocks.createBlock( 'evenr/logo-gallery', { gap: 32 } ) ) );
 	await select( GALLERY );
 	await page.addStyleTag( { content: '.block-editor-block-popover{visibility:hidden!important}' } );
 	await shoot( page, path, await around( page, [ gallery() ], 16 ) );
@@ -248,14 +248,14 @@ await picture( 'hide-and-remove-logos-2', ( path ) => write( { width: 1000, heig
 	await insert( content.gallery );
 	await page.evaluate( () => {
 		const store = window.wp.data.select( 'core/block-editor' );
-		const id = store.getClientIdsWithDescendants().filter( ( item ) => store.getBlockName( item ) === 'simple-logo-gallery/logo' )[ 3 ];
+		const id = store.getClientIdsWithDescendants().filter( ( item ) => store.getBlockName( item ) === 'evenr/logo' )[ 3 ];
 		window.wp.data.dispatch( 'core/block-editor' ).updateBlockAttributes( id, { metadata: { blockVisibility: false } } );
 	} );
 	await page.getByRole( 'button', { name: 'Document Overview' } ).click();
 	await page.waitForTimeout( 800 );
 	await page.evaluate( () => {
 		const store = window.wp.data.select( 'core/block-editor' );
-		const id = store.getClientIdsWithDescendants().filter( ( item ) => store.getBlockName( item ) === 'simple-logo-gallery/logo' )[ 3 ];
+		const id = store.getClientIdsWithDescendants().filter( ( item ) => store.getBlockName( item ) === 'evenr/logo' )[ 3 ];
 		window.wp.data.dispatch( 'core/block-editor' ).selectBlock( id );
 	} );
 	await page.waitForTimeout( 1200 );
@@ -271,11 +271,11 @@ await picture( 'hide-and-remove-logos-2', ( path ) => write( { width: 1000, heig
 await picture( 'layouts-1', ( path ) => look( 'look-layouts', 960, async ( page ) => {
 	await page.emulateMedia( { reducedMotion: 'no-preference' } );
 	await page.waitForTimeout( 1500 );
-	await shoot( page, path, await band( page, [ main( page ).locator( 'h2' ).first(), page.locator( '.wp-block-simple-logo-gallery__pause' ) ], 32 ) );
+	await shoot( page, path, await band( page, [ main( page ).locator( 'h2' ).first(), page.locator( '.wp-block-evenr-logo-gallery__pause' ) ], 32 ) );
 } ) );
 
 await picture( 'layouts-2', ( path ) => look( 'look-wrap', 390, async ( page ) => {
-	await shoot( page, path, await band( page, [ page.locator( '.wp-block-simple-logo-gallery-logo-gallery' ) ], 32 ) );
+	await shoot( page, path, await band( page, [ page.locator( '.wp-block-evenr-logo-gallery' ) ], 32 ) );
 } ) );
 
 await picture( 'marquee-1', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
@@ -292,11 +292,11 @@ await picture( 'marquee-2', ( path ) => look( 'look-marquee', 960, async ( page 
 	await page.emulateMedia( { reducedMotion: 'no-preference' } );
 	await page.mouse.move( 2, 2 );
 	await page.waitForTimeout( 3000 );
-	await shoot( page, path, await band( page, [ page.locator( '.wp-block-simple-logo-gallery-logo-gallery' ) ], 32 ) );
+	await shoot( page, path, await band( page, [ page.locator( '.wp-block-evenr-logo-gallery' ) ], 32 ) );
 } ) );
 
 await picture( 'sizing-1', ( path ) => look( 'look-sizes', 800, async ( page ) => {
-	await shoot( page, path, await band( page, [ main( page ).locator( 'h2' ).first(), page.locator( '.wp-block-simple-logo-gallery-logo-gallery' ).last() ], 32 ) );
+	await shoot( page, path, await band( page, [ main( page ).locator( 'h2' ).first(), page.locator( '.wp-block-evenr-logo-gallery' ).last() ], 32 ) );
 } ) );
 
 await picture( 'sizing-2', ( path ) => write( { sidebar: true, height: 1000 }, async ( { page, content, insert, select } ) => {
@@ -391,7 +391,7 @@ await picture( 'one-color-logos-1', ( path ) => write( { width: 1000, height: 13
 	await shoot( page, path, await around( page, [ toolbar(), menu ], 24 ) );
 } ) );
 await picture( 'one-color-logos-2', ( path ) => look( 'look-dark', 960, async ( page ) => {
-	const clip = await around( page, [ main( page ).locator( '.wp-block-simple-logo-gallery-logo-gallery' ) ], 0 );
+	const clip = await around( page, [ main( page ).locator( '.wp-block-evenr-logo-gallery' ) ], 0 );
 	await shoot( page, path, { ...clip, y: clip.y + 1, height: clip.height - 2 } );
 } ) );
 await close();

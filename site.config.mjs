@@ -2,10 +2,10 @@ import { defineSite } from 'documentation-site/config';
 
 // The name, the address, the tagline and the port are in family.json, which the other sites have too.
 export default defineSite( {
-	slug: 'simple-logo-gallery',
-	repository: 'https://github.com/thomasguillot/simple-logo-gallery',
+	slug: 'evenr-logo-gallery',
+	repository: 'https://github.com/thomasguillot/evenr-logo-gallery',
 	scheme: 'dark',
-	social: 'Simple Logo Gallery: A logo row that looks even, below a row of eight logos',
+	social: 'Evenr Logo Gallery: A logo row that looks even, with no JavaScript for visitors, below a row of eight logos',
 	readers: 'For the people who add the logos, and for those who build the site.',
 	alone: 'It works in block themes and classic themes, and needs no other plugin.',
 	license: 'GPL',
@@ -15,7 +15,7 @@ export default defineSite( {
 	note: 'The logos on these pages are made up.',
 	menu: { text: 'Layouts', href: '/#layouts' },
 	sources: {
-		'simple-logo-gallery': { repository: 'https://github.com/thomasguillot/simple-logo-gallery.git', ref: '1.6.1' },
+		'evenr-logo-gallery': { repository: 'https://github.com/thomasguillot/evenr-logo-gallery.git', ref: '1.0.0' },
 	},
 	demos: [ { blueprint: 'blueprint.json' } ],
 	docs: [

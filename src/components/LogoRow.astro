@@ -5,11 +5,11 @@ import LogoItem from './LogoItem.astro';
 import logos from '../../generated/data/logos.json';
 
 const { id, style, copies = 0 } = Astro.props;
-const block = 'wp-block-simple-logo-gallery';
+const block = 'wp-block-evenr-logo-gallery';
 const icon = { viewBox: '0 0 24 24', width: 24, height: 24, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'aria-hidden': 'true' } as const;
 ---
 
-<div id={ id } class={ block + '-logo-gallery is-justified-center' } style={ `--slg-count:${ logos.length };${ style }` }>
+<div id={ id } class={ block + ' is-justified-center' } style={ `--elg-count:${ logos.length };${ style }` }>
 	{ copies ? (
 		<Fragment>
 			<div class={ block + '__viewport' }>

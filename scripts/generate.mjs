@@ -6,7 +6,7 @@ import { completeLook, rules, tokenRules } from 'documentation-site/look';
 import { json, notice, pluginFacts, sass } from 'documentation-site/wordpress';
 import look from '../look.mjs';
 
-const name = 'simple-logo-gallery';
+const name = 'evenr-logo-gallery';
 needFiles( { [ name ]: [ name + '.php', 'readme.txt', 'src/block.json', 'src/style.scss', 'site/src/data/logos.json' ] } );
 const plugin = folderOf( name );
 const { save, saveFont, write } = collect();

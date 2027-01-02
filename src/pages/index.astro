@@ -18,19 +18,19 @@ const changeOf = ( { h, crop }: ( typeof logos )[ number ] ) => {
 	const change = Math.round( ( h / crop[ 3 ] - 1 ) * 10 ) * 10;
 	return change ? `${ Math.abs( change ) }% ${ change > 0 ? 'bigger' : 'smaller' }` : 'Same size';
 };
-const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marquee' ], [ 0, 'scripts for your visitors to load' ], [ 1, 'size to set, for the whole row' ] ];
+const figures = [ [ 0, 'scripts for your visitors to load' ], [ layouts.length, 'layouts: wrapping rows, one row and a marquee' ], [ 1, 'size to set, for the whole row' ] ];
 ---
 
-<Base title="a logo row that looks even, for WordPress" description="A WordPress block that sizes each logo by how big it looks, so that logos of every shape make one even row. No JavaScript on your site.">
+<Base title="a logo row that looks even, for WordPress" description="Makes logos of any shape look equally large, with no JavaScript for your visitors. A block that works like the Gallery block.">
 	<Lead title="A logo row that looks even" headlineFirst>
 		<div slot="stage" class="logo-stage" role="group" aria-label="Example logos">
-			<LogoRow id="hero-row" style="--slg-size:clamp(24px,4.2vw,61px);--slg-gap:calc(var(--slg-size)*.55);--slg-size-sm:30px;--slg-gap-sm:18px" />
+			<LogoRow id="hero-row" style="--elg-size:clamp(24px,4.2vw,61px);--elg-gap:calc(var(--elg-size)*.55);--elg-size-sm:30px;--elg-gap-sm:18px" />
 			<fieldset class="picker" id="hero-mode" aria-label="The same logos" hidden>
 				<label><input type="radio" name="mode" value="height" autocomplete="off" /><span>Without the plugin</span></label>
 				<label><input type="radio" name="mode" value="balanced" checked autocomplete="off" /><span>With the plugin</span></label>
 			</fieldset>
 		</div>
-		<p class="lead__standfirst">Simple Logo Gallery is a WordPress block. It gives each logo the size that looks right next to the others.</p>
+		<p class="lead__standfirst">No JavaScript for your visitors. Evenr Logo Gallery is a WordPress block that works out the sizes in the editor, so that logos of any shape look equally large.</p>
 		<Buttons />
 		<Fragment slot="rail"><Figures title="In the plugin" items={ figures } /></Fragment>
 	</Lead>
@@ -40,7 +40,7 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 		<ul class="logo-sheet" role="list">
 			{ logos.map( ( logo ) => (
 				<li>
-					<div class="wp-block-simple-logo-gallery-logo-gallery is-justified-center"><div class="wp-block-simple-logo-gallery__list"><LogoItem logo={ logo } as="div" /></div></div>
+					<div class="wp-block-evenr-logo-gallery is-justified-center"><div class="wp-block-evenr-logo-gallery__list"><LogoItem logo={ logo } as="div" /></div></div>
 					<p>{ changeOf( logo ) }</p>
 				</li>
 			) ) }
@@ -49,7 +49,7 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 
 	<Section title="Three layouts" id="layouts" more={ { href: '/layouts/', text: 'Choose a layout' } }>
 		<p class="intro"><span data-interactive>Set a size, a spacing and a layout, then resize the window. </span>The row does here what it does on your site.</p>
-		<div class="logo-bench"><LogoRow id="try-row" copies={ 3 } style="--slg-size:40px;--slg-gap:28px;--slg-marquee-repeat:2" /></div>
+		<div class="logo-bench"><LogoRow id="try-row" copies={ 3 } style="--elg-size:40px;--elg-gap:28px;--elg-marquee-repeat:2" /></div>
 		<form class="logo-controls" id="controls" hidden>
 			<fieldset class="picker" aria-label="Layout">
 				<b aria-hidden="true">Layout</b>
@@ -62,7 +62,7 @@ const figures = [ [ layouts.length, 'layouts: wrapping rows, one row and a marqu
 
 	<HomeEnd>
 		<Fragment slot="facts">
-			<div><h3>Nothing extra to load</h3><p>The sizes are saved with the page. Your visitors get plain images and a small stylesheet, and no scripts, so the logos do not jump while the page loads.</p></div>
+			<div><h3>No JavaScript for visitors</h3><p>The sizes are worked out in the editor and saved with the page. Your visitors get plain images and a small stylesheet, so the logos do not jump while the page loads.</p></div>
 			<div><h3>Rows that look even</h3><p>When the logos do not fit, they wrap onto more rows. Small screens get their own size. <a href="/sizing/">Size and spacing</a></p></div>
 			<div><h3>Each logo is a block</h3><p>Move, replace, link or remove a logo in the editor, the same way you handle images in a Gallery. <a href="/add-logos/">Add and order logos</a></p></div>
 			<div><h3>Measured by Logo Soup</h3><p>The measuring is done by <a href="https://github.com/sanity-labs/logo-soup">Logo Soup</a> from Sanity, used under the MIT license.</p></div>

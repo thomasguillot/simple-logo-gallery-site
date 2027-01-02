@@ -1,7 +1,7 @@
 [
 	{ "slug": "gunnr", "name": "Gunnr", "address": "https://gunnr.space.fast", "tagline": "A WordPress theme for magazines and blogs.", "port": 4401, "out": true },
 	{ "slug": "gaffr", "name": "Gaffr", "address": "https://gaffr.space.fast", "tagline": "A live blog and match blocks for WordPress.", "port": 4402, "out": true },
-	{ "slug": "simple-logo-gallery", "name": "Simple Logo Gallery", "address": "https://simple-logo-gallery.space.fast", "tagline": "A WordPress block for a logo row that looks even.", "port": 4403, "out": true },
+	{ "slug": "evenr-logo-gallery", "name": "Evenr Logo Gallery", "address": "https://evenr-logo-gallery.space.fast", "tagline": "A WordPress block for logos that look equally large, without JavaScript.", "port": 4403, "out": true },
 	{ "slug": "base-layr", "name": "Base Layr", "address": "https://base-layr-wp.space.fast", "tagline": "A neutral WordPress theme for small software products and small shops.", "port": 4404, "out": true },
 	{ "slug": "plastc", "name": "Plastc", "address": "https://plastc-wp.space.fast", "tagline": "A WordPress theme with a molded plastic look, for blogs and shops.", "port": 4405, "out": true }
 ]

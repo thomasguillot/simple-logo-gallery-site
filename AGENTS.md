@@ -1,6 +1,6 @@
 # Agent instructions
 
-The website of the WordPress plugin Simple Logo Gallery: a home page and the documentation, as static pages. The layout, components, search and commands come from the package [documentation-site](https://github.com/thomasguillot/documentation-site), which is built with Astro and Fumadocs. Its README describes what a page in Markdown can use, and `npx site` lists every command.
+The website of the WordPress plugin Evenr Logo Gallery: a home page and the documentation, as static pages. The layout, components, search and commands come from the package [documentation-site](https://github.com/thomasguillot/documentation-site), which is built with Astro and Fumadocs. Its README describes what a page in Markdown can use, and `npx site` lists every command.
 
 ## Run it
 
@@ -30,7 +30,7 @@ A draft lands in `dist-draft/` and has a page with every component at `/draft/co
 | `generated/` | Written by the commands. Never edit it by hand |
 | `sources/` | The products, fetched from GitHub. Not in Git |
 
-## Refresh it after a release of Simple Logo Gallery
+## Refresh it after a release of Evenr Logo Gallery
 
 The scripts read the plugin from `sources/`, at the version in `ref` in `site.config.mjs`. Raise it, then run these in this order:
 
@@ -80,13 +80,13 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
 
    ```sh
    cd dist
-   sf publish . --prebuilt --space simple-logo-gallery --spa false --message "What changed" --no-open --wait --yes
+   sf publish . --prebuilt --space evenr-logo-gallery --spa false --message "What changed" --no-open --wait --yes
    ```
 
 4. The first time, make the Space public and let search engines in:
 
    ```sh
-   sf access set --space simple-logo-gallery --level public --role viewer --indexing
+   sf access set --space evenr-logo-gallery --level public --role viewer --indexing
    ```
 
 5. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
@@ -106,8 +106,8 @@ A change to a component, the layout or a check belongs in that package, because 
 
 ## Rules
 
-- State no fact about Simple Logo Gallery by hand if `scripts/generate.mjs` can read it.
-- The home page is for visitors who do not know Simple Logo Gallery, and it is about Simple Logo Gallery only. It says that it is free and open source. It does not say who makes it. Keep names out of titles, descriptions, social images and the search.
+- State no fact about Evenr Logo Gallery by hand if `scripts/generate.mjs` can read it.
+- The home page is for visitors who do not know Evenr Logo Gallery, and it is about Evenr Logo Gallery only. It says that it is free and open source. It does not say who makes it. Keep names out of titles, descriptions, social images and the search.
 - Explain the sizing in words that somebody understands who has never thought about logos. No numbers, ratios or names of values.
 - To change the look, change `look.mjs`. Text has a contrast of WCAG AA. The audit measures it.
 - Every page reads without JavaScript.

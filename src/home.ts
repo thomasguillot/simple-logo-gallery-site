@@ -1,4 +1,4 @@
-const ITEM = '.wp-block-simple-logo-gallery__item';
+const ITEM = '.wp-block-evenr-logo-gallery__item';
 const isCalm = matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
 
 /** Where the artwork of a logo is on the screen. At the same height the whole file shows, so the artwork is the cropped part of the image. */
@@ -61,15 +61,15 @@ mode.addEventListener( 'change', ( event ) => setBalanced( ( event.target as HTM
 
 const form = document.querySelector< HTMLFormElement >( '#controls' )!;
 const row = document.querySelector< HTMLElement >( '#try-row' )!;
-const widths = [ ...row.querySelectorAll< HTMLElement >( `[role="list"] > ${ ITEM }` ) ].map( ( item ) => parseFloat( item.style.getPropertyValue( '--slg-w' ) ) );
+const widths = [ ...row.querySelectorAll< HTMLElement >( `[role="list"] > ${ ITEM }` ) ].map( ( item ) => parseFloat( item.style.getPropertyValue( '--elg-w' ) ) );
 form.hidden = false;
 form.addEventListener( 'input', () => {
 	const { size, gap, layout } = Object.fromEntries( new FormData( form ) ) as Record< string, string >;
 	const list = widths.reduce( ( sum, width ) => sum + width, 0 ) * Number( size ) + widths.length * Number( gap );
-	row.style.setProperty( '--slg-size', size + 'px' );
-	row.style.setProperty( '--slg-gap', gap + 'px' );
+	row.style.setProperty( '--elg-size', size + 'px' );
+	row.style.setProperty( '--elg-gap', gap + 'px' );
 	// The PHP of the plugin works this out: two lists of logos, at 40 pixels a second.
-	row.style.setProperty( '--slg-marquee-duration', ( Math.max( 1200, 2 * list ) / 40 ).toFixed( 2 ) + 's' );
+	row.style.setProperty( '--elg-marquee-duration', ( Math.max( 1200, 2 * list ) / 40 ).toFixed( 2 ) + 's' );
 	row.classList.toggle( 'is-single-row', layout === 'row' );
 	row.classList.toggle( 'is-layout-marquee', layout === 'marquee' );
 	form.querySelectorAll( 'output' ).forEach( ( output ) => ( output.textContent = ( output.previousElementSibling as HTMLInputElement ).value + 'px' ) );
