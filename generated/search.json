@@ -1847,7 +1847,7 @@
 				},
 				{
 					"heading": "logo-attributes",
-					"content": "| Attribute    | Value                                                                                           |\n| ------------ | ----------------------------------------------------------------------------------------------- |\n| `isAltTyped` | Only in the editor, never saved: whether the alternative text was edited while the file uploads |",
+					"content": "| Attribute    | Value                                                                                                                                                                   |\n| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `isAltTyped` | Only in the editor, never saved: whether the alternative text is the author's own, typed while the file uploads or brought from an Image block whose file still uploads |",
 					"table": "table-1"
 				},
 				{
