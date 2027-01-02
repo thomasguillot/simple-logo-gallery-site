@@ -1773,7 +1773,7 @@
 				},
 				{
 					"heading": "gallery-attributes",
-					"content": "| Attribute | Value                      |\n| --------- | -------------------------- |\n| `layout`  | `wrap`, `row` or `marquee` |",
+					"content": "| Attribute | Value                                      |\n| --------- | ------------------------------------------ |\n| `layout`  | `wrap`, `row` or `marquee`, default `wrap` |",
 					"table": "table-0"
 				},
 				{
@@ -1843,6 +1843,11 @@
 				{
 					"heading": "logo-attributes",
 					"content": "| Attribute | Value                                         |\n| --------- | --------------------------------------------- |\n| `alt`     | The alternative text. Absent when it is empty |",
+					"table": "table-1"
+				},
+				{
+					"heading": "logo-attributes",
+					"content": "| Attribute    | Value                                                                                           |\n| ------------ | ----------------------------------------------------------------------------------------------- |\n| `isAltTyped` | Only in the editor, never saved: whether the alternative text was edited while the file uploads |",
 					"table": "table-1"
 				},
 				{
