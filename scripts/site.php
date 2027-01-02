@@ -78,11 +78,11 @@ function elg_site_seed() {
 
 	elg_site_page(
 		'look-layouts',
-		$heading( 'Wrap' ) . elg_site_gallery( $logos ) . $heading( 'One row' ) . elg_site_gallery( $logos, array( 'layout' => 'row' ) ) . $heading( 'Marquee' ) . elg_site_gallery( $logos, array( 'layout' => 'marquee' ) ),
+		$heading( 'Wrap' ) . elg_site_gallery( $logos ) . $heading( 'One row' ) . elg_site_gallery( $logos, array( 'layout' => 'row' ) ) . $heading( 'Marquee' ) . elg_site_gallery( $logos, array( 'layout' => 'marquee', 'marqueePauseButton' => true ) ),
 		$author
 	);
 	elg_site_page( 'look-wrap', elg_site_gallery( $logos ), $author );
-	elg_site_page( 'look-marquee', elg_site_gallery( $logos, array( 'layout' => 'marquee', 'align' => 'wide' ) ), $author );
+	elg_site_page( 'look-marquee', elg_site_gallery( $logos, array( 'layout' => 'marquee', 'align' => 'wide', 'marqueePauseButton' => true ) ), $author );
 
 	$four = $pick( 'Pinewave', 'Quillby', 'Halfmoon', 'Tessel' );
 	elg_site_page( 'look-sizes', $heading( 'Size 32' ) . elg_site_gallery( $four, array( 'baseSize' => 32 ) ) . $heading( 'Size 72' ) . elg_site_gallery( $four, array( 'baseSize' => 72 ) ), $author );
